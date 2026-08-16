@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Archive Collection · SÖL Modern Sage Women's Apparel</title>
-  <meta name="description" content="Explore our complete capsule collection of sustainable women's clothing, tailored outerwear, silk dresses, and cashmere knitwear in tonal sage green.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/style.css">
@@ -25,7 +25,7 @@
       </div>
       <div class="top-bar-links">
         <a href="contact.html">Concierge</a>
-        <a href="#">Join Atelier / Sign In</a>
+        <a href="auth.html" id="top-bar-auth-link">Join Atelier / Sign In</a>
       </div>
     </div>
   </div>
@@ -64,6 +64,13 @@
             <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
           </svg>
           <span class="action-badge" id="wishlist-count-badge" style="display:none;">0</span>
+        </a>
+
+        <a href="auth.html" class="action-btn" id="header-account-btn" aria-label="My Account" title="My Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
         </a>
 
         <button class="action-btn" onclick="openCartDrawer()" aria-label="Shopping Bag">
@@ -146,7 +153,6 @@
         <!-- Sticky Filter Sidebar (Desktop) -->
         <aside class="filter-sidebar" aria-label="Product Filters">
           
-          <!-- Category Filter -->
           <div class="filter-group">
             <h3 class="filter-group-title">Category</h3>
             <div class="filter-options-list">
@@ -178,7 +184,6 @@
             </div>
           </div>
 
-          <!-- Size Filter -->
           <div class="filter-group">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
               <h3 class="filter-group-title" style="margin-bottom: 0;">Size</h3>
@@ -193,7 +198,6 @@
             </div>
           </div>
 
-          <!-- Price Range Slider -->
           <div class="filter-group">
             <h3 class="filter-group-title">Price Range</h3>
             <div class="price-range-wrap">
@@ -205,7 +209,6 @@
             </div>
           </div>
 
-          <!-- Material Filter -->
           <div class="filter-group">
             <h3 class="filter-group-title">Fabric / Fiber</h3>
             <div class="filter-options-list">
@@ -241,7 +244,6 @@
             <!-- Dynamically populated by js/shop.js -->
           </div>
 
-          <!-- Load More / Pagination -->
           <div class="load-more-wrap">
             <button class="btn btn-outline" onclick="showToast('All current catalogue items are loaded.')">You have viewed all 12 styles</button>
           </div>
@@ -266,7 +268,7 @@
 
   </main>
 
-  <!-- Mobile Filter Slide-Out Drawer (Bottom / Side Sheet) -->
+  <!-- Mobile Filter Slide-Out Drawer -->
   <aside class="mobile-nav-drawer" id="mobile-filter-drawer" style="width: 90%; max-width: 400px; padding: 24px;" aria-label="Mobile Filters">
     <div class="mobile-nav-header">
       <h2 class="drawer-title" style="font-size: 1.25rem;">REFINE SELECTION</h2>
@@ -353,7 +355,7 @@
             <a href="contact.html#faq">Complimentary Returns</a>
             <a href="javascript:void(0)" onclick="openSizeGuideModal()">Size & Fit Guide</a>
             <a href="contact.html#faq">Garment Care</a>
-            <a href="about.html">Atelier Sustainability</a>
+            <a href="auth.html">My Account</a>
           </div>
         </div>
 
@@ -416,7 +418,7 @@
         <span>Estimated Total</span>
         <span id="cart-total">$285.00</span>
       </div>
-      <button class="btn btn-primary btn-full" onclick="showToast('Proceeding to encrypted checkout...')">Proceed to Checkout</button>
+      <a href="checkout.html" class="btn btn-primary btn-full">Proceed to Checkout</a>
       <button class="btn btn-outline btn-full" onclick="closeCartDrawer()">Continue Browsing</button>
     </div>
   </aside>
@@ -443,7 +445,7 @@
       <a href="javascript:void(0)" onclick="closeMobileNav(); openSearchModal();">🔍 Search Collection</a>
       <a href="javascript:void(0)" onclick="closeMobileNav(); openSizeGuideModal();">📏 Size & Fit Guide</a>
       <a href="contact.html">📞 VIP Concierge</a>
-      <a href="#">👤 My Account</a>
+      <a href="auth.html" id="mobile-auth-link">👤 My Account</a>
     </div>
   </aside>
 

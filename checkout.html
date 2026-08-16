@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout · SÖL Modern Sage Women's Apparel</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Pinterest">PIN</a>
+        <a href="#" aria-label="Editorial Journal">JOURNAL</a>
+      </div>
+      <div class="top-bar-msg">
+        COMPLIMENTARY WORLDWIDE DELIVERY ON ORDERS OVER <span>$150</span>
+      </div>
+      <div class="top-bar-links">
+        <a href="contact.html">Concierge</a>
+        <a href="auth.html" id="top-bar-auth-link">Join Atelier / Sign In</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Site Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <button class="menu-toggle" id="menu-toggle-btn" onclick="openMobileNav()" aria-label="Open Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a href="index.html" class="site-logo">
+        SÖL<span>.</span>
+        <span class="logo-sub">ATELIER</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="action-btn" onclick="openSearchModal()" aria-label="Search Collection">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <a href="shop.html" class="action-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="action-badge" id="wishlist-count-badge" style="display:none;">0</span>
+        </a>
+
+        <a href="auth.html" class="action-btn" id="header-account-btn" aria-label="My Account" title="My Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </a>
+
+        <button class="action-btn" onclick="openCartDrawer()" aria-label="Shopping Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="action-badge cart-count-badge">1</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    
+    <section class="checkout-section">
+      <div class="container">
+        
+        <div class="checkout-header">
+          <span class="section-subtitle">Secure Atelier Checkout</span>
+          <h1 class="checkout-title">COMPLETE YOUR ACQUISITION</h1>
+        </div>
+
+        <!-- 4-Step Indicator Bar -->
+        <div class="checkout-steps-tracker" aria-label="Checkout Progress">
+          <div class="step-indicator active" id="step-indicator-1">
+            <div class="step-num">1</div>
+            <span>Review Bag</span>
+          </div>
+          <div class="step-divider"></div>
+          <div class="step-indicator" id="step-indicator-2">
+            <div class="step-num">2</div>
+            <span>Shipping</span>
+          </div>
+          <div class="step-divider"></div>
+          <div class="step-indicator" id="step-indicator-3">
+            <div class="step-num">3</div>
+            <span>Payment</span>
+          </div>
+          <div class="step-divider"></div>
+          <div class="step-indicator" id="step-indicator-4">
+            <div class="step-num">4</div>
+            <span>Confirmation</span>
+          </div>
+        </div>
+
+        <!-- Checkout Grid: Panels + Sticky Summary -->
+        <div class="checkout-grid">
+          
+          <!-- Left: Step Panels -->
+          <div class="checkout-panel-card">
+            
+            <!-- STEP 1: BAG REVIEW -->
+            <div class="checkout-step-panel active" id="checkout-panel-step1">
+              <h2 class="panel-heading">1. Review Your Selected Garments</h2>
+              
+              <div class="checkout-bag-list" id="checkout-bag-list">
+                <!-- Dynamically populated from CartState -->
+              </div>
+
+              <div class="checkout-empty-state" id="checkout-bag-empty" style="display: none;">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin: 0 auto 12px; color: var(--color-sage-400);">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                </svg>
+                <h3 style="font-size: 1.2rem; margin-bottom: 6px;">Your bag is currently empty</h3>
+                <p class="text-muted text-sm" style="margin-bottom: 20px;">Please select items from our collection before proceeding to checkout.</p>
+                <a href="shop.html" class="btn btn-sage">Browse Collection</a>
+              </div>
+
+              <div class="step-actions-row">
+                <a href="shop.html" class="btn btn-outline">← Back to Shop</a>
+                <button type="button" class="btn btn-primary" id="btn-step1-continue">Continue to Shipping →</button>
+              </div>
+            </div>
+
+            <!-- STEP 2: SHIPPING DETAILS -->
+            <div class="checkout-step-panel" id="checkout-panel-step2">
+              <h2 class="panel-heading">2. Shipping Destination</h2>
+              
+              <form class="checkout-form" id="shipping-form" novalidate>
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label class="form-label" for="ship-fname">First Name *</label>
+                    <input type="text" id="ship-fname" class="form-input" placeholder="e.g. Elena" required>
+                    <span class="form-error-msg">Required</span>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="ship-lname">Last Name *</label>
+                    <input type="text" id="ship-lname" class="form-input" placeholder="e.g. Dubois" required>
+                    <span class="form-error-msg">Required</span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="ship-email">Email Address for Dispatch Tracking *</label>
+                  <input type="email" id="ship-email" class="form-input" placeholder="elena@example.com" required>
+                  <span class="form-error-msg">Valid email required</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="ship-address">Street Address *</label>
+                  <input type="text" id="ship-address" class="form-input" placeholder="e.g. 142 Mercer Street, Apt 4B" required>
+                  <span class="form-error-msg">Street address required</span>
+                </div>
+
+                <div class="form-grid-3">
+                  <div class="form-group">
+                    <label class="form-label" for="ship-city">City *</label>
+                    <input type="text" id="ship-city" class="form-input" placeholder="New York" required>
+                    <span class="form-error-msg">Required</span>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="ship-zip">ZIP / Postal *</label>
+                    <input type="text" id="ship-zip" class="form-input" placeholder="10012" required>
+                    <span class="form-error-msg">Required</span>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="ship-country">Country *</label>
+                    <select id="ship-country" class="form-input" style="background-color: var(--color-white);" required>
+                      <option value="US" selected>United States</option>
+                      <option value="CA">Canada</option>
+                      <option value="UK">United Kingdom</option>
+                      <option value="FR">France</option>
+                      <option value="DE">Germany</option>
+                      <option value="AU">Australia</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="step-actions-row">
+                  <button type="button" class="btn btn-outline" id="btn-step2-back">← Back to Bag</button>
+                  <button type="button" class="btn btn-primary" id="btn-step2-continue">Continue to Payment →</button>
+                </div>
+              </form>
+            </div>
+
+            <!-- STEP 3: PAYMENT -->
+            <div class="checkout-step-panel" id="checkout-panel-step3">
+              <h2 class="panel-heading">3. Payment Details</h2>
+              
+              <!-- Demo Notice Banner -->
+              <div class="demo-banner" style="margin-bottom: 24px;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                  <line x1="1" y1="10" x2="23" y2="10"></line>
+                </svg>
+                <div>
+                  <strong>Front-End Portfolio Showcase Notice:</strong> This is a demonstration checkout. No real payment is collected or processed. You can enter any mock test card details.
+                </div>
+              </div>
+
+              <!-- Payment Method Selector Tabs -->
+              <div class="payment-tabs">
+                <button type="button" class="payment-tab-btn active" data-payment-method="card">💳 Credit Card</button>
+                <button type="button" class="payment-tab-btn" data-payment-method="paypal">🅿️ PayPal Demo</button>
+                <button type="button" class="payment-tab-btn" data-payment-method="apple"> Apple Pay Demo</button>
+              </div>
+
+              <!-- Credit Card Form -->
+              <div class="card-inputs-box" id="card-inputs-box">
+                <div class="form-group">
+                  <label class="form-label" for="pay-card-name">Name on Card *</label>
+                  <input type="text" id="pay-card-name" class="form-input" placeholder="e.g. Elena Dubois" value="Elena Dubois" required>
+                  <span class="form-error-msg">Cardholder name required</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="pay-card-num">Card Number *</label>
+                  <input type="text" id="pay-card-num" class="form-input" placeholder="4532 •••• •••• 8892" value="4532 8890 1234 5678" maxlength="19" required>
+                  <span class="form-error-msg">Valid card number required</span>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label class="form-label" for="pay-card-exp">Expiration (MM/YY) *</label>
+                    <input type="text" id="pay-card-exp" class="form-input" placeholder="08/28" value="12/28" maxlength="5" required>
+                    <span class="form-error-msg">Expiry required</span>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="pay-card-cvc">CVC Security Code *</label>
+                    <input type="password" id="pay-card-cvc" class="form-input" placeholder="•••" value="842" maxlength="4" required>
+                    <span class="form-error-msg">CVC required</span>
+                  </div>
+                </div>
+              </div>
+
+              <div id="alt-payment-box" style="display: none;"></div>
+
+              <div class="step-actions-row">
+                <button type="button" class="btn btn-outline" id="btn-step3-back">← Back to Shipping</button>
+                <button type="button" class="btn btn-primary" id="btn-place-order">Place Demo Order →</button>
+              </div>
+            </div>
+
+            <!-- STEP 4: CONFIRMATION -->
+            <div class="checkout-step-panel" id="checkout-panel-step4">
+              <div class="confirmation-box">
+                <div class="confirm-badge-icon">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+
+                <span class="section-subtitle" style="color: var(--color-sage-600);">Order Confirmed</span>
+                <h2 style="font-size: 1.8rem; font-weight: 700; margin: 0;">THANK YOU FOR YOUR ORDER</h2>
+                
+                <p class="text-muted text-sm" style="max-width: 480px;">
+                  Your order has been registered in the SÖL atelier. A simulated confirmation email has been dispatched to <strong id="confirm-email-display" style="color: var(--color-dark);">elena@example.com</strong>.
+                </p>
+
+                <div>
+                  <div class="text-xs text-muted" style="text-transform: uppercase; letter-spacing: 0.1em;">Order Reference</div>
+                  <div class="order-id-highlight" id="confirm-order-id">SOL-982144</div>
+                </div>
+
+                <div style="display: flex; gap: 12px; margin-top: 16px; flex-wrap: wrap; justify-content: center;">
+                  <a href="shop.html" class="btn btn-primary">Continue Shopping</a>
+                  <a href="auth.html" class="btn btn-outline">View Atelier Account</a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right: Sticky Order Summary Sidebar -->
+          <aside class="order-summary-card" aria-label="Order Summary">
+            <h3 style="font-family: var(--font-display); font-size: 1.15rem; text-transform: uppercase; margin-bottom: 16px;">
+              Order Summary
+            </h3>
+
+            <!-- Mini items list -->
+            <div class="summary-items-list" id="summary-mini-items">
+              <!-- Populated via CheckoutEngine -->
+            </div>
+
+            <!-- Calculation rows -->
+            <div class="summary-rows-group">
+              <div class="summary-calc-row">
+                <span class="text-muted">Subtotal</span>
+                <span id="summary-subtotal">$285.00</span>
+              </div>
+              <div class="summary-calc-row">
+                <span class="text-muted">Shipping (Over $150 Free)</span>
+                <span id="summary-shipping" style="color: var(--color-sage-600); font-weight: 600;">FREE</span>
+              </div>
+              <div class="summary-calc-row">
+                <span class="text-muted">Estimated Sales Tax (8%)</span>
+                <span id="summary-tax">$22.80</span>
+              </div>
+              <div class="summary-calc-row summary-total-row">
+                <span>Total</span>
+                <span id="summary-total">$307.80</span>
+              </div>
+            </div>
+
+            <div class="security-perk-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+              <span>256-Bit Encrypted Demo Checkout</span>
+            </div>
+          </aside>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Marquee Divider -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-item">COMPLIMENTARY WORLDWIDE DELIVERY <span class="marquee-dot"></span></div>
+        <div class="marquee-item">30-DAY EFFORTLESS ATELIER RETURNS <span class="marquee-dot"></span></div>
+        <div class="marquee-item">ETHICALLY TAILORED IN NATURAL FIBERS <span class="marquee-dot"></span></div>
+        <div class="marquee-item">COMPLIMENTARY WORLDWIDE DELIVERY <span class="marquee-dot"></span></div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-col footer-col-brand">
+          <div class="footer-brand-title">SÖL STUDIO</div>
+          <p>
+            An independent editorial atelier focused on conscious women's tailoring, modern streetwear silhouettes, and sustainable botanical textiles in tonal sage.
+          </p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="TikTok">TT</a>
+            <a href="#" aria-label="Pinterest">PI</a>
+            <a href="#" aria-label="Vimeo">VM</a>
+          </div>
+        </div>
+
+        <div class="footer-col accordion-col">
+          <h4 class="footer-heading">Collections</h4>
+          <div class="footer-links">
+            <a href="shop.html">All Apparel</a>
+            <a href="shop.html?category=Outerwear">Tailored Outerwear</a>
+            <a href="shop.html?category=Dresses">Silk Slip Dresses</a>
+            <a href="shop.html?category=Tops">Knitwear & Tops</a>
+            <a href="shop.html?category=Bottoms">Pleated Trousers</a>
+            <a href="shop.html?category=Accessories">Leather Goods</a>
+          </div>
+        </div>
+
+        <div class="footer-col accordion-col">
+          <h4 class="footer-heading">Client Concierge</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Us</a>
+            <a href="contact.html#faq">Shipping & Deliveries</a>
+            <a href="contact.html#faq">Complimentary Returns</a>
+            <a href="javascript:void(0)" onclick="openSizeGuideModal()">Size & Fit Guide</a>
+            <a href="contact.html#faq">Garment Care</a>
+            <a href="about.html">Atelier Sustainability</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">VIP Journal</h4>
+          <p style="font-size: 0.85rem; color: var(--color-sage-200); margin-bottom: 12px;">
+            Subscribe for quiet releases and editorial lookbooks.
+          </p>
+          <form class="footer-newsletter-form" action="#">
+            <input type="email" class="footer-newsletter-input" placeholder="Your email address..." required aria-label="Footer Email">
+            <button type="submit" class="footer-newsletter-btn">→</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 SÖL STUDIO INC. ALL RIGHTS RESERVED. ETHICALLY CRAFTED.</div>
+        <div class="footer-payments">
+          <span class="payment-badge">VISA</span>
+          <span class="payment-badge">MASTERCARD</span>
+          <span class="payment-badge">AMEX</span>
+          <span class="payment-badge">APPLE PAY</span>
+          <span class="payment-badge">KLARNA</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Drawers & Modals -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+
+  <!-- Cart Slide-Out Drawer -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Bag">
+    <div class="drawer-header">
+      <h2 class="drawer-title">YOUR BAG (<span class="cart-count-badge">1</span>)</h2>
+      <button class="drawer-close" onclick="closeCartDrawer()" aria-label="Close Shopping Bag">✕</button>
+    </div>
+
+    <div class="shipping-meter">
+      <div class="meter-text" id="shipping-meter-text">
+        Add <strong>$0.00</strong> more for Complimentary Shipping
+      </div>
+      <div class="meter-bar">
+        <div class="meter-fill" id="shipping-meter-fill" style="width: 100%;"></div>
+      </div>
+    </div>
+
+    <div class="cart-items" id="cart-drawer-items"></div>
+
+    <div class="cart-footer" id="cart-drawer-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">$285.00</span>
+      </div>
+      <div class="cart-summary-row" style="color: var(--color-sage-600); font-weight: 600;">
+        <span>Shipping</span>
+        <span>FREE</span>
+      </div>
+      <div class="cart-summary-row cart-total-row">
+        <span>Estimated Total</span>
+        <span id="cart-total">$285.00</span>
+      </div>
+      <a href="checkout.html" class="btn btn-primary btn-full">Proceed to Checkout</a>
+      <button class="btn btn-outline btn-full" onclick="closeCartDrawer()">Continue Browsing</button>
+    </div>
+  </aside>
+
+  <!-- Mobile Nav Slide-Out Drawer -->
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div class="mobile-nav-header">
+      <a href="index.html" class="site-logo">
+        SÖL<span>.</span>
+      </a>
+      <button class="drawer-close" onclick="closeMobileNav()" aria-label="Close Menu">✕</button>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link" onclick="closeMobileNav()">Home</a>
+      <a href="shop.html" class="mobile-nav-link" onclick="closeMobileNav()">Shop Collection</a>
+      <a href="about.html" class="mobile-nav-link" onclick="closeMobileNav()">About Us</a>
+      <a href="contact.html" class="mobile-nav-link" onclick="closeMobileNav()">Contact & FAQ</a>
+    </nav>
+
+    <div class="mobile-nav-divider"></div>
+
+    <div class="mobile-secondary-links">
+      <a href="javascript:void(0)" onclick="closeMobileNav(); openSearchModal();">🔍 Search Collection</a>
+      <a href="javascript:void(0)" onclick="closeMobileNav(); openSizeGuideModal();">📏 Size & Fit Guide</a>
+      <a href="contact.html">📞 VIP Concierge</a>
+      <a href="auth.html" id="mobile-auth-link">👤 My Account</a>
+    </div>
+  </aside>
+
+  <!-- Global Search Modal -->
+  <div class="search-modal" id="search-modal" aria-label="Search Catalog">
+    <div class="search-form-wrap">
+      <input type="text" class="search-input" id="site-search-input" placeholder="Search by style, fabric, or color..." aria-label="Search">
+      <button class="search-close" onclick="closeSearchModal()" aria-label="Close Search">✕</button>
+      
+      <div class="search-quick-tags">
+        <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Trending:</span>
+        <span class="search-tag">Trench Coat</span>
+        <span class="search-tag">Silk Slip</span>
+        <span class="search-tag">Cashmere</span>
+        <span class="search-tag">Wide Leg</span>
+        <span class="search-tag">Olive Blazer</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Size Guide Modal -->
+  <div class="modal" id="size-guide-modal" aria-label="Size Guide">
+    <button class="modal-close" onclick="closeSizeGuideModal()" aria-label="Close Modal">✕</button>
+    <div style="margin-bottom: 24px;">
+      <span class="section-subtitle">Precision Fit</span>
+      <h2 style="font-size: 1.75rem;">SÖL Size & Measurement Guide</h2>
+      <p class="text-muted text-sm">All measurements are provided in inches. Our silhouettes are cut with a relaxed, architectural drape.</p>
+    </div>
+
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+        <thead>
+          <tr style="background-color: var(--color-sage-100); border-bottom: 2px solid var(--color-sage-300);">
+            <th style="padding: 12px;">Size</th>
+            <th style="padding: 12px;">US</th>
+            <th style="padding: 12px;">Bust (in)</th>
+            <th style="padding: 12px;">Waist (in)</th>
+            <th style="padding: 12px;">Hips (in)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">XS</td>
+            <td style="padding: 12px;">0 - 2</td>
+            <td style="padding: 12px;">32 - 33"</td>
+            <td style="padding: 12px;">24 - 25"</td>
+            <td style="padding: 12px;">34 - 35"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">S</td>
+            <td style="padding: 12px;">4 - 6</td>
+            <td style="padding: 12px;">34 - 35"</td>
+            <td style="padding: 12px;">26 - 27"</td>
+            <td style="padding: 12px;">36 - 37"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border); background-color: var(--color-sage-50);">
+            <td style="padding: 12px; font-weight: 700;">M</td>
+            <td style="padding: 12px;">8 - 10</td>
+            <td style="padding: 12px;">36 - 37"</td>
+            <td style="padding: 12px;">28 - 29"</td>
+            <td style="padding: 12px;">38 - 39"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">L</td>
+            <td style="padding: 12px;">12 - 14</td>
+            <td style="padding: 12px;">38 - 40"</td>
+            <td style="padding: 12px;">30 - 32"</td>
+            <td style="padding: 12px;">40 - 42"</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px; font-weight: 700;">XL</td>
+            <td style="padding: 12px;">16</td>
+            <td style="padding: 12px;">41 - 43"</td>
+            <td style="padding: 12px;">33 - 35"</td>
+            <td style="padding: 12px;">43 - 45"</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atelier Account & Sign In · SÖL Modern Sage Women's Apparel</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Pinterest">PIN</a>
+        <a href="#" aria-label="Editorial Journal">JOURNAL</a>
+      </div>
+      <div class="top-bar-msg">
+        COMPLIMENTARY WORLDWIDE DELIVERY ON ORDERS OVER <span>$150</span>
+      </div>
+      <div class="top-bar-links">
+        <a href="contact.html">Concierge</a>
+        <a href="auth.html" id="top-bar-auth-link">Join Atelier / Sign In</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Site Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <button class="menu-toggle" id="menu-toggle-btn" onclick="openMobileNav()" aria-label="Open Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a href="index.html" class="site-logo">
+        SÖL<span>.</span>
+        <span class="logo-sub">ATELIER</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="action-btn" onclick="openSearchModal()" aria-label="Search Collection">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <a href="shop.html" class="action-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="action-badge" id="wishlist-count-badge" style="display:none;">0</span>
+        </a>
+
+        <!-- Account Shortcut -->
+        <a href="auth.html" class="action-btn" id="header-account-btn" aria-label="My Account" title="My Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </a>
+
+        <button class="action-btn" onclick="openCartDrawer()" aria-label="Shopping Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="action-badge cart-count-badge">1</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    
+    <section class="auth-section">
+      <div class="container auth-container">
+        
+        <!-- Auth Card -->
+        <div class="auth-card">
+          
+          <!-- Demo Notice Banner -->
+          <div class="demo-banner">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <div>
+              <strong>Front-End Demo Authentication:</strong> Client-side simulation using browser local storage. Try demo login with <code>elena@example.com</code> / <code>password123</code> or create your own test account.
+            </div>
+          </div>
+
+          <!-- Forms Container (Unauthenticated State) -->
+          <div id="auth-forms-container">
+            <!-- Tabs -->
+            <div class="auth-tabs">
+              <button class="auth-tab-btn active" id="tab-signin-btn" type="button">Sign In</button>
+              <button class="auth-tab-btn" id="tab-signup-btn" type="button">Create Account</button>
+            </div>
+
+            <!-- Sign In Form -->
+            <div id="signin-form-wrap">
+              <form class="auth-form" id="signin-form" novalidate>
+                <div class="form-group">
+                  <label class="form-label" for="signin-email">Email Address</label>
+                  <input type="email" id="signin-email" class="form-input" placeholder="elena@example.com" value="elena@example.com" required>
+                  <span class="form-error-msg">Please enter a valid email address.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="signin-password">Password</label>
+                  <input type="password" id="signin-password" class="form-input" placeholder="••••••••" value="password123" required>
+                  <span class="form-error-msg">Please enter your password.</span>
+                </div>
+
+                <div class="form-options-row">
+                  <label class="remember-label">
+                    <input type="checkbox" checked>
+                    <span>Remember me</span>
+                  </label>
+                  <a href="javascript:void(0)" class="forgot-link" onclick="showToast('Password reset link simulated: check demo console.')">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full" style="height: 50px;">Sign In to Atelier</button>
+              </form>
+            </div>
+
+            <!-- Create Account Form -->
+            <div id="signup-form-wrap" style="display: none;">
+              <form class="auth-form" id="signup-form" novalidate>
+                <div class="form-group">
+                  <label class="form-label" for="signup-name">Full Name</label>
+                  <input type="text" id="signup-name" class="form-input" placeholder="e.g. Margot Dubois" required>
+                  <span class="form-error-msg">Please enter your full name.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="signup-email">Email Address</label>
+                  <input type="email" id="signup-email" class="form-input" placeholder="margot@example.com" required>
+                  <span class="form-error-msg">Please enter a valid email address.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="signup-password">Password (min 6 characters)</label>
+                  <input type="password" id="signup-password" class="form-input" placeholder="••••••••" required>
+                  <span class="form-error-msg">Password must be at least 6 characters.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="signup-password-confirm">Confirm Password</label>
+                  <input type="password" id="signup-password-confirm" class="form-input" placeholder="••••••••" required>
+                  <span class="form-error-msg">Passwords must match.</span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full" style="height: 50px;">Create Atelier Account</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Account Dashboard View (Authenticated State) -->
+          <div class="account-view" id="account-view-wrap" style="display: none;">
+            <div class="account-header-card">
+              <div class="account-avatar" id="acc-avatar">E</div>
+              <div class="account-meta">
+                <h2 class="account-name" id="acc-name">Elena Dubois</h2>
+                <div class="account-email" id="acc-email">elena@example.com</div>
+                <span class="account-tier-badge">Atelier VIP Member</span>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="account-section-title">Recent Order History</h3>
+              <div class="account-orders-box">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin: 0 auto 10px; color: var(--color-sage-400);">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+                <p style="font-weight: 600; font-size: 0.9rem; margin-bottom: 4px;">No completed orders yet</p>
+                <p style="font-size: 0.8rem;">When you complete a checkout, your demo order summary will appear here.</p>
+              </div>
+            </div>
+
+            <div class="account-actions">
+              <a href="shop.html" class="btn btn-primary" style="flex: 1;">Explore Collection</a>
+              <button class="btn btn-outline" id="account-signout-btn" style="flex: 1;" type="button">Sign Out</button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Marquee Ticker -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-item">ATELIER PRIVILEGES · EARLY ACCESS <span class="marquee-dot"></span></div>
+        <div class="marquee-item">COMPLIMENTARY WORLDWIDE DELIVERY OVER $150 <span class="marquee-dot"></span></div>
+        <div class="marquee-item">CONSCIOUS WOMEN'S TAILORING <span class="marquee-dot"></span></div>
+        <div class="marquee-item">ATELIER PRIVILEGES · EARLY ACCESS <span class="marquee-dot"></span></div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-col footer-col-brand">
+          <div class="footer-brand-title">SÖL STUDIO</div>
+          <p>
+            An independent editorial atelier focused on conscious women's tailoring, modern streetwear silhouettes, and sustainable botanical textiles in tonal sage.
+          </p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="TikTok">TT</a>
+            <a href="#" aria-label="Pinterest">PI</a>
+            <a href="#" aria-label="Vimeo">VM</a>
+          </div>
+        </div>
+
+        <div class="footer-col accordion-col">
+          <h4 class="footer-heading">Collections</h4>
+          <div class="footer-links">
+            <a href="shop.html">All Apparel</a>
+            <a href="shop.html?category=Outerwear">Tailored Outerwear</a>
+            <a href="shop.html?category=Dresses">Silk Slip Dresses</a>
+            <a href="shop.html?category=Tops">Knitwear & Tops</a>
+            <a href="shop.html?category=Bottoms">Pleated Trousers</a>
+            <a href="shop.html?category=Accessories">Leather Goods</a>
+          </div>
+        </div>
+
+        <div class="footer-col accordion-col">
+          <h4 class="footer-heading">Client Concierge</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Us</a>
+            <a href="contact.html#faq">Shipping & Deliveries</a>
+            <a href="contact.html#faq">Complimentary Returns</a>
+            <a href="javascript:void(0)" onclick="openSizeGuideModal()">Size & Fit Guide</a>
+            <a href="contact.html#faq">Garment Care</a>
+            <a href="about.html">Atelier Sustainability</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">VIP Journal</h4>
+          <p style="font-size: 0.85rem; color: var(--color-sage-200); margin-bottom: 12px;">
+            Subscribe for quiet releases and editorial lookbooks.
+          </p>
+          <form class="footer-newsletter-form" action="#">
+            <input type="email" class="footer-newsletter-input" placeholder="Your email address..." required aria-label="Footer Email">
+            <button type="submit" class="footer-newsletter-btn">→</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 SÖL STUDIO INC. ALL RIGHTS RESERVED. ETHICALLY CRAFTED.</div>
+        <div class="footer-payments">
+          <span class="payment-badge">VISA</span>
+          <span class="payment-badge">MASTERCARD</span>
+          <span class="payment-badge">AMEX</span>
+          <span class="payment-badge">APPLE PAY</span>
+          <span class="payment-badge">KLARNA</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Drawers & Modals -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+
+  <!-- Cart Slide-Out Drawer -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Bag">
+    <div class="drawer-header">
+      <h2 class="drawer-title">YOUR BAG (<span class="cart-count-badge">1</span>)</h2>
+      <button class="drawer-close" onclick="closeCartDrawer()" aria-label="Close Shopping Bag">✕</button>
+    </div>
+
+    <div class="shipping-meter">
+      <div class="meter-text" id="shipping-meter-text">
+        Add <strong>$0.00</strong> more for Complimentary Shipping
+      </div>
+      <div class="meter-bar">
+        <div class="meter-fill" id="shipping-meter-fill" style="width: 100%;"></div>
+      </div>
+    </div>
+
+    <div class="cart-items" id="cart-drawer-items"></div>
+
+    <div class="cart-footer" id="cart-drawer-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">$285.00</span>
+      </div>
+      <div class="cart-summary-row" style="color: var(--color-sage-600); font-weight: 600;">
+        <span>Shipping</span>
+        <span>FREE</span>
+      </div>
+      <div class="cart-summary-row cart-total-row">
+        <span>Estimated Total</span>
+        <span id="cart-total">$285.00</span>
+      </div>
+      <a href="checkout.html" class="btn btn-primary btn-full">Proceed to Checkout</a>
+      <button class="btn btn-outline btn-full" onclick="closeCartDrawer()">Continue Browsing</button>
+    </div>
+  </aside>
+
+  <!-- Mobile Nav Slide-Out Drawer -->
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div class="mobile-nav-header">
+      <a href="index.html" class="site-logo">
+        SÖL<span>.</span>
+      </a>
+      <button class="drawer-close" onclick="closeMobileNav()" aria-label="Close Menu">✕</button>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link" onclick="closeMobileNav()">Home</a>
+      <a href="shop.html" class="mobile-nav-link" onclick="closeMobileNav()">Shop Collection</a>
+      <a href="about.html" class="mobile-nav-link" onclick="closeMobileNav()">About Us</a>
+      <a href="contact.html" class="mobile-nav-link" onclick="closeMobileNav()">Contact & FAQ</a>
+    </nav>
+
+    <div class="mobile-nav-divider"></div>
+
+    <div class="mobile-secondary-links">
+      <a href="javascript:void(0)" onclick="closeMobileNav(); openSearchModal();">🔍 Search Collection</a>
+      <a href="javascript:void(0)" onclick="closeMobileNav(); openSizeGuideModal();">📏 Size & Fit Guide</a>
+      <a href="contact.html">📞 VIP Concierge</a>
+      <a href="auth.html" id="mobile-auth-link">👤 My Account</a>
+    </div>
+  </aside>
+
+  <!-- Global Search Modal -->
+  <div class="search-modal" id="search-modal" aria-label="Search Catalog">
+    <div class="search-form-wrap">
+      <input type="text" class="search-input" id="site-search-input" placeholder="Search by style, fabric, or color..." aria-label="Search">
+      <button class="search-close" onclick="closeSearchModal()" aria-label="Close Search">✕</button>
+      
+      <div class="search-quick-tags">
+        <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Trending:</span>
+        <span class="search-tag">Trench Coat</span>
+        <span class="search-tag">Silk Slip</span>
+        <span class="search-tag">Cashmere</span>
+        <span class="search-tag">Wide Leg</span>
+        <span class="search-tag">Olive Blazer</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Size Guide Modal -->
+  <div class="modal" id="size-guide-modal" aria-label="Size Guide">
+    <button class="modal-close" onclick="closeSizeGuideModal()" aria-label="Close Modal">✕</button>
+    <div style="margin-bottom: 24px;">
+      <span class="section-subtitle">Precision Fit</span>
+      <h2 style="font-size: 1.75rem;">SÖL Size & Measurement Guide</h2>
+      <p class="text-muted text-sm">All measurements are provided in inches. Our silhouettes are cut with a relaxed, architectural drape.</p>
+    </div>
+
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+        <thead>
+          <tr style="background-color: var(--color-sage-100); border-bottom: 2px solid var(--color-sage-300);">
+            <th style="padding: 12px;">Size</th>
+            <th style="padding: 12px;">US</th>
+            <th style="padding: 12px;">Bust (in)</th>
+            <th style="padding: 12px;">Waist (in)</th>
+            <th style="padding: 12px;">Hips (in)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">XS</td>
+            <td style="padding: 12px;">0 - 2</td>
+            <td style="padding: 12px;">32 - 33"</td>
+            <td style="padding: 12px;">24 - 25"</td>
+            <td style="padding: 12px;">34 - 35"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">S</td>
+            <td style="padding: 12px;">4 - 6</td>
+            <td style="padding: 12px;">34 - 35"</td>
+            <td style="padding: 12px;">26 - 27"</td>
+            <td style="padding: 12px;">36 - 37"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border); background-color: var(--color-sage-50);">
+            <td style="padding: 12px; font-weight: 700;">M</td>
+            <td style="padding: 12px;">8 - 10</td>
+            <td style="padding: 12px;">36 - 37"</td>
+            <td style="padding: 12px;">28 - 29"</td>
+            <td style="padding: 12px;">38 - 39"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">L</td>
+            <td style="padding: 12px;">12 - 14</td>
+            <td style="padding: 12px;">38 - 40"</td>
+            <td style="padding: 12px;">30 - 32"</td>
+            <td style="padding: 12px;">40 - 42"</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px; font-weight: 700;">XL</td>
+            <td style="padding: 12px;">16</td>
+            <td style="padding: 12px;">41 - 43"</td>
+            <td style="padding: 12px;">33 - 35"</td>
+            <td style="padding: 12px;">43 - 45"</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

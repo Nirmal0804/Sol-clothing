@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SÖL · Modern Sage Women's Apparel & Atelier</title>
-  <meta name="description" content="Editorial fashion boutique offering consciously crafted women's clothing, architectural tailoring, and sustainable natural fibers in tonal sage.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/style.css">
@@ -25,7 +25,7 @@
       </div>
       <div class="top-bar-links">
         <a href="contact.html">Concierge</a>
-        <a href="#">Join Atelier / Sign In</a>
+        <a href="auth.html" id="top-bar-auth-link">Join Atelier / Sign In</a>
       </div>
     </div>
   </div>
@@ -70,6 +70,14 @@
             <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
           </svg>
           <span class="action-badge" id="wishlist-count-badge" style="display:none;">0</span>
+        </a>
+
+        <!-- Account Shortcut -->
+        <a href="auth.html" class="action-btn" id="header-account-btn" aria-label="My Account" title="My Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
         </a>
 
         <!-- Cart Trigger -->
@@ -147,7 +155,6 @@
         </div>
 
         <div class="category-grid">
-          <!-- Category 1: Dresses -->
           <a href="shop.html?category=Dresses" class="category-card">
             <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=700&q=80" alt="Silk slip and tailored dresses in muted tones">
             <div class="category-content">
@@ -156,7 +163,6 @@
             </div>
           </a>
 
-          <!-- Category 2: Tops & Knitwear -->
           <a href="shop.html?category=Tops" class="category-card">
             <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="Refined shirts, wrap tops, and cashmere knitwear">
             <div class="category-content">
@@ -165,7 +171,6 @@
             </div>
           </a>
 
-          <!-- Category 3: Outerwear -->
           <a href="shop.html?category=Outerwear" class="category-card">
             <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=700&q=80" alt="Wool trenches and structured sculpted blazers">
             <div class="category-content">
@@ -174,7 +179,6 @@
             </div>
           </a>
 
-          <!-- Category 4: Accessories & Leather -->
           <a href="shop.html?category=Accessories" class="category-card">
             <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=80" alt="Vegetable-tanned leather bags and cashmere scarves">
             <div class="category-content">
@@ -407,7 +411,6 @@
         </div>
 
         <div class="journal-grid">
-          <!-- Story 1 -->
           <article class="journal-card">
             <div class="journal-img-wrap">
               <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=80" alt="Subtle layering guide for autumn tones">
@@ -422,7 +425,6 @@
             <a href="#" class="btn-link">Read Article →</a>
           </article>
 
-          <!-- Story 2 -->
           <article class="journal-card">
             <div class="journal-img-wrap">
               <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=700&q=80" alt="Behind the scenes at the Lyon silk weavers">
@@ -437,7 +439,6 @@
             <a href="#" class="btn-link">Read Article →</a>
           </article>
 
-          <!-- Story 3 -->
           <article class="journal-card">
             <div class="journal-img-wrap">
               <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=700&q=80" alt="Minimalist city wardrobe essentials">
@@ -518,7 +519,6 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top-grid">
-        <!-- Col 1: Brand -->
         <div class="footer-col footer-col-brand">
           <div class="footer-brand-title">SÖL STUDIO</div>
           <p>
@@ -532,7 +532,6 @@
           </div>
         </div>
 
-        <!-- Col 2: Shop Links -->
         <div class="footer-col accordion-col">
           <h4 class="footer-heading">Collections</h4>
           <div class="footer-links">
@@ -545,7 +544,6 @@
           </div>
         </div>
 
-        <!-- Col 3: Customer Care -->
         <div class="footer-col accordion-col">
           <h4 class="footer-heading">Client Concierge</h4>
           <div class="footer-links">
@@ -554,11 +552,10 @@
             <a href="contact.html#faq">Complimentary Returns</a>
             <a href="javascript:void(0)" onclick="openSizeGuideModal()">Size & Fit Guide</a>
             <a href="contact.html#faq">Garment Care</a>
-            <a href="about.html">Atelier Sustainability</a>
+            <a href="auth.html">My Account</a>
           </div>
         </div>
 
-        <!-- Col 4: Newsletter -->
         <div class="footer-col">
           <h4 class="footer-heading">VIP Journal</h4>
           <p style="font-size: 0.85rem; color: var(--color-sage-200); margin-bottom: 12px;">
@@ -571,7 +568,6 @@
         </div>
       </div>
 
-      <!-- Footer Bottom -->
       <div class="footer-bottom">
         <div>© 2026 SÖL STUDIO INC. ALL RIGHTS RESERVED. ETHICALLY CRAFTED.</div>
         <div class="footer-payments">
@@ -585,11 +581,7 @@
     </div>
   </footer>
 
-  <!-- ==========================================================================
-       GLOBAL DRAWERS & MODALS
-       ========================================================================== -->
-
-  <!-- Drawer Overlay -->
+  <!-- Global Drawers & Modals -->
   <div class="drawer-overlay" id="drawer-overlay"></div>
 
   <!-- Cart Slide-Out Drawer -->
@@ -599,7 +591,6 @@
       <button class="drawer-close" onclick="closeCartDrawer()" aria-label="Close Shopping Bag">✕</button>
     </div>
 
-    <!-- Free Shipping Meter -->
     <div class="shipping-meter">
       <div class="meter-text" id="shipping-meter-text">
         Add <strong>$0.00</strong> more for Complimentary Shipping
@@ -609,12 +600,8 @@
       </div>
     </div>
 
-    <!-- Cart Items List -->
-    <div class="cart-items" id="cart-drawer-items">
-      <!-- Items dynamically populated via main.js -->
-    </div>
+    <div class="cart-items" id="cart-drawer-items"></div>
 
-    <!-- Cart Footer & Checkout -->
     <div class="cart-footer" id="cart-drawer-footer">
       <div class="cart-summary-row">
         <span>Subtotal</span>
@@ -628,7 +615,7 @@
         <span>Estimated Total</span>
         <span id="cart-total">$285.00</span>
       </div>
-      <button class="btn btn-primary btn-full" onclick="showToast('Proceeding to encrypted checkout...')">Proceed to Checkout</button>
+      <a href="checkout.html" class="btn btn-primary btn-full">Proceed to Checkout</a>
       <button class="btn btn-outline btn-full" onclick="closeCartDrawer()">Continue Browsing</button>
     </div>
   </aside>
@@ -655,7 +642,7 @@
       <a href="javascript:void(0)" onclick="closeMobileNav(); openSearchModal();">🔍 Search Collection</a>
       <a href="javascript:void(0)" onclick="closeMobileNav(); openSizeGuideModal();">📏 Size & Fit Guide</a>
       <a href="contact.html">📞 VIP Concierge</a>
-      <a href="#">👤 My Account</a>
+      <a href="auth.html" id="mobile-auth-link">👤 My Account</a>
     </div>
   </aside>
 
@@ -734,12 +721,6 @@
           </tr>
         </tbody>
       </table>
-    </div>
-
-    <div style="margin-top: 24px; padding: 16px; background-color: var(--color-sage-50); border: 1px solid var(--color-sage-100);">
-      <p style="font-size: 0.8rem; color: var(--color-sage-800);">
-        <strong>Fit Recommendation:</strong> If you are in between sizes or prefer a tailored closer fit rather than our signature oversized streetwear silhouette, we recommend sizing down one size.
-      </p>
     </div>
   </div>
 

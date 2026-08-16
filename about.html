@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Our Story & Atelier · SÖL Modern Sage Women's Apparel</title>
-  <meta name="description" content="Discover the origins and slow-fashion ethos of SÖL STUDIO. Designed in Paris, honoring regenerative botanical fibers and conscious tailoring.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/style.css">
@@ -25,7 +25,7 @@
       </div>
       <div class="top-bar-links">
         <a href="contact.html">Concierge</a>
-        <a href="#">Join Atelier / Sign In</a>
+        <a href="auth.html" id="top-bar-auth-link">Join Atelier / Sign In</a>
       </div>
     </div>
   </div>
@@ -64,6 +64,13 @@
             <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
           </svg>
           <span class="action-badge" id="wishlist-count-badge" style="display:none;">0</span>
+        </a>
+
+        <a href="auth.html" class="action-btn" id="header-account-btn" aria-label="My Account" title="My Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
         </a>
 
         <button class="action-btn" onclick="openCartDrawer()" aria-label="Shopping Bag">
@@ -155,7 +162,6 @@
         </div>
 
         <div class="pillars-grid">
-          <!-- Pillar 1 -->
           <div class="pillar-card">
             <div class="pillar-icon">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -168,7 +174,6 @@
             </p>
           </div>
 
-          <!-- Pillar 2 -->
           <div class="pillar-card">
             <div class="pillar-icon">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -184,7 +189,6 @@
             </p>
           </div>
 
-          <!-- Pillar 3 -->
           <div class="pillar-card">
             <div class="pillar-icon">
               <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -309,7 +313,7 @@
             <a href="contact.html#faq">Complimentary Returns</a>
             <a href="javascript:void(0)" onclick="openSizeGuideModal()">Size & Fit Guide</a>
             <a href="contact.html#faq">Garment Care</a>
-            <a href="about.html">Atelier Sustainability</a>
+            <a href="auth.html">My Account</a>
           </div>
         </div>
 
@@ -372,7 +376,7 @@
         <span>Estimated Total</span>
         <span id="cart-total">$285.00</span>
       </div>
-      <button class="btn btn-primary btn-full" onclick="showToast('Proceeding to encrypted checkout...')">Proceed to Checkout</button>
+      <a href="checkout.html" class="btn btn-primary btn-full">Proceed to Checkout</a>
       <button class="btn btn-outline btn-full" onclick="closeCartDrawer()">Continue Browsing</button>
     </div>
   </aside>
@@ -399,7 +403,7 @@
       <a href="javascript:void(0)" onclick="closeMobileNav(); openSearchModal();">🔍 Search Collection</a>
       <a href="javascript:void(0)" onclick="closeMobileNav(); openSizeGuideModal();">📏 Size & Fit Guide</a>
       <a href="contact.html">📞 VIP Concierge</a>
-      <a href="#">👤 My Account</a>
+      <a href="auth.html" id="mobile-auth-link">👤 My Account</a>
     </div>
   </aside>
 

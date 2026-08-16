@@ -1,11 +1,12 @@
 /**
  * SÖL / SAGE STUDIO - GLOBAL APP LOGIC
- * Cart state, Wishlist, Drawers, Modals, Header Scroll, Toast notifications
+ * Cart state, Wishlist, Drawers, Modals, Header Scroll, Toast notifications & Auth synchronization
  */
 
 // Global Storage Keys
 const STORAGE_CART_KEY = 'sage_studio_cart';
 const STORAGE_WISHLIST_KEY = 'sage_studio_wishlist';
+const STORAGE_AUTH_SESSION_KEY = 'sage_studio_session';
 
 // Free shipping threshold
 const FREE_SHIPPING_THRESHOLD = 150;
@@ -202,7 +203,6 @@ const WishlistState = {
       badge.textContent = this.items.length;
       badge.style.display = this.items.length > 0 ? 'flex' : 'none';
     }
-    // Update active wishlist hearts on page
     document.querySelectorAll('[data-wishlist-id]').forEach(btn => {
       const id = btn.getAttribute('data-wishlist-id');
       if (this.has(id)) {
@@ -215,6 +215,43 @@ const WishlistState = {
     });
   }
 };
+
+// User Session Header Reflection
+function updateHeaderAuthState() {
+  const topBarLink = document.getElementById('top-bar-auth-link');
+  const mobileAuthLink = document.getElementById('mobile-auth-link');
+  const headerAccountBtn = document.getElementById('header-account-btn');
+
+  try {
+    const sessionData = localStorage.getItem(STORAGE_AUTH_SESSION_KEY);
+    if (sessionData) {
+      const session = JSON.parse(sessionData);
+      const firstName = session.name ? session.name.split(' ')[0] : 'Member';
+      
+      if (topBarLink) {
+        topBarLink.textContent = `Hi, ${firstName} (Account)`;
+        topBarLink.href = 'auth.html';
+      }
+      if (mobileAuthLink) {
+        mobileAuthLink.textContent = `👤 Hi, ${firstName} (Account)`;
+      }
+      if (headerAccountBtn) {
+        headerAccountBtn.style.color = 'var(--color-sage-600)';
+      }
+    } else {
+      if (topBarLink) {
+        topBarLink.textContent = 'Join Atelier / Sign In';
+        topBarLink.href = 'auth.html';
+      }
+      if (mobileAuthLink) {
+        mobileAuthLink.textContent = '👤 My Account';
+      }
+      if (headerAccountBtn) {
+        headerAccountBtn.style.color = '';
+      }
+    }
+  } catch(e) {}
+}
 
 // Toast Notifications
 function showToast(message) {
@@ -300,6 +337,7 @@ function closeSizeGuideModal() {
 document.addEventListener('DOMContentLoaded', () => {
   CartState.init();
   WishlistState.init();
+  updateHeaderAuthState();
 
   // Sticky header scroll behavior
   const header = document.querySelector('.site-header');
@@ -328,6 +366,19 @@ document.addEventListener('DOMContentLoaded', () => {
       window.location.href = `shop.html?search=${encodeURIComponent(q)}`;
     });
   });
+
+  // Search input enter trigger
+  const searchInput = document.getElementById('site-search-input');
+  if (searchInput) {
+    searchInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        const q = searchInput.value.trim();
+        if (q) {
+          window.location.href = `shop.html?search=${encodeURIComponent(q)}`;
+        }
+      }
+    });
+  }
 
   // Footer mobile accordions
   document.querySelectorAll('.footer-col.accordion-col .footer-heading').forEach(head => {

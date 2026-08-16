@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Structured Oversized Trench · SÖL Modern Sage Women's Apparel</title>
-  <meta name="description" content="Shop the Structured Oversized Trench in Sage Olive. Consciously tailored in organic cotton & tencel with architectural proportions and botanical dyes.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/style.css">
@@ -25,7 +25,7 @@
       </div>
       <div class="top-bar-links">
         <a href="contact.html">Concierge</a>
-        <a href="#">Join Atelier / Sign In</a>
+        <a href="auth.html" id="top-bar-auth-link">Join Atelier / Sign In</a>
       </div>
     </div>
   </div>
@@ -66,6 +66,13 @@
           <span class="action-badge" id="wishlist-count-badge" style="display:none;">0</span>
         </a>
 
+        <a href="auth.html" class="action-btn" id="header-account-btn" aria-label="My Account" title="My Account">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </a>
+
         <button class="action-btn" onclick="openCartDrawer()" aria-label="Shopping Bag">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
             <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
@@ -101,7 +108,6 @@
           
           <!-- Left: Gallery Component -->
           <div class="pdp-gallery-wrap">
-            <!-- Thumbnail list -->
             <div class="pdp-thumbs-list">
               <div class="pdp-thumb active" data-img-src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=1000&q=85">
                 <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=200&q=80" alt="Front view thumbnail">
@@ -117,7 +123,6 @@
               </div>
             </div>
 
-            <!-- Main Big Image -->
             <div class="pdp-main-image-wrap">
               <span class="badge badge-new gallery-badge">Atelier Bestseller</span>
               <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=1000&q=85" alt="The Structured Oversized Trench in Sage Olive" id="pdp-main-img" class="pdp-main-image">
@@ -222,8 +227,6 @@
 
             <!-- Accordion Group -->
             <div class="accordion-wrapper">
-              
-              <!-- Accordion 1 -->
               <div class="accordion-item">
                 <button class="accordion-btn">
                   <span>Product Details & Fit</span>
@@ -243,7 +246,6 @@
                 </div>
               </div>
 
-              <!-- Accordion 2 -->
               <div class="accordion-item">
                 <button class="accordion-btn">
                   <span>Fabric, Composition & Care</span>
@@ -258,7 +260,6 @@
                 </div>
               </div>
 
-              <!-- Accordion 3 -->
               <div class="accordion-item">
                 <button class="accordion-btn">
                   <span>Shipping & Returns</span>
@@ -271,7 +272,6 @@
                   </div>
                 </div>
               </div>
-
             </div>
 
           </div>
@@ -326,9 +326,7 @@
           </div>
         </div>
 
-        <!-- Reviews Grid -->
         <div class="reviews-grid">
-          <!-- Review 1 -->
           <div class="review-card">
             <div class="rating-stars">★★★★★</div>
             <div class="review-author">
@@ -340,7 +338,6 @@
             <div class="review-date">Purchased Size: M · 2 weeks ago</div>
           </div>
 
-          <!-- Review 2 -->
           <div class="review-card">
             <div class="rating-stars">★★★★★</div>
             <div class="review-author">
@@ -352,7 +349,6 @@
             <div class="review-date">Purchased Size: S · 1 month ago</div>
           </div>
 
-          <!-- Review 3 -->
           <div class="review-card">
             <div class="rating-stars">★★★★★</div>
             <div class="review-author">
@@ -380,7 +376,6 @@
         </div>
 
         <div class="product-grid-4">
-          <!-- Item 1 -->
           <div class="product-card">
             <div class="product-image-wrap">
               <a href="product.html">
@@ -404,7 +399,6 @@
             </div>
           </div>
 
-          <!-- Item 2 -->
           <div class="product-card">
             <div class="product-image-wrap">
               <a href="product.html">
@@ -428,7 +422,6 @@
             </div>
           </div>
 
-          <!-- Item 3 -->
           <div class="product-card">
             <div class="product-image-wrap">
               <a href="product.html">
@@ -452,7 +445,6 @@
             </div>
           </div>
 
-          <!-- Item 4 -->
           <div class="product-card">
             <div class="product-image-wrap">
               <a href="product.html">
@@ -577,7 +569,7 @@
             <a href="contact.html#faq">Complimentary Returns</a>
             <a href="javascript:void(0)" onclick="openSizeGuideModal()">Size & Fit Guide</a>
             <a href="contact.html#faq">Garment Care</a>
-            <a href="about.html">Atelier Sustainability</a>
+            <a href="auth.html">My Account</a>
           </div>
         </div>
 
@@ -640,7 +632,7 @@
         <span>Estimated Total</span>
         <span id="cart-total">$285.00</span>
       </div>
-      <button class="btn btn-primary btn-full" onclick="showToast('Proceeding to encrypted checkout...')">Proceed to Checkout</button>
+      <a href="checkout.html" class="btn btn-primary btn-full">Proceed to Checkout</a>
       <button class="btn btn-outline btn-full" onclick="closeCartDrawer()">Continue Browsing</button>
     </div>
   </aside>
@@ -667,7 +659,7 @@
       <a href="javascript:void(0)" onclick="closeMobileNav(); openSearchModal();">🔍 Search Collection</a>
       <a href="javascript:void(0)" onclick="closeMobileNav(); openSizeGuideModal();">📏 Size & Fit Guide</a>
       <a href="contact.html">📞 VIP Concierge</a>
-      <a href="#">👤 My Account</a>
+      <a href="auth.html" id="mobile-auth-link">👤 My Account</a>
     </div>
   </aside>
 
