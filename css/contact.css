@@ -1,0 +1,226 @@
+/* ==========================================================================
+   PAGE 5: CONTACT & CONCIERGE PAGE STYLES
+   ========================================================================== */
+
+.contact-section {
+  padding: clamp(32px, 5vw, 64px) 0 var(--space-4xl);
+}
+
+.contact-hero-wrap {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto clamp(32px, 5vw, 64px);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(32px, 5vw, 64px);
+  align-items: start;
+}
+
+/* Contact Form */
+.contact-form-card {
+  background-color: var(--color-cream-card);
+  padding: clamp(24px, 4vw, 44px);
+  border: 1px solid var(--color-border-light);
+}
+
+.contact-form-title {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-xs);
+}
+
+.contact-form-subtitle {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  margin-bottom: var(--space-xl);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  position: relative;
+}
+
+.form-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 12px 16px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  font-size: 0.9rem;
+  color: var(--color-dark);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: var(--color-sage-600);
+  box-shadow: 0 0 0 1px var(--color-sage-600);
+}
+
+.form-input.error,
+.form-select.error,
+.form-textarea.error {
+  border-color: var(--color-accent);
+}
+
+.form-error-msg {
+  font-size: 0.75rem;
+  color: var(--color-accent);
+  display: none;
+}
+
+.form-group.has-error .form-error-msg {
+  display: block;
+}
+
+.form-textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+/* Concierge & Store Details Card */
+.concierge-card {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.concierge-info-box {
+  background-color: var(--color-sage-50);
+  padding: clamp(24px, 4vw, 36px);
+  border: 1px solid var(--color-sage-100);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.info-item {
+  display: flex;
+  gap: 14px;
+}
+
+.info-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-sage-200);
+  color: var(--color-sage-800);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.info-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 2px;
+}
+
+.info-detail {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+.info-detail a:hover {
+  color: var(--color-sage-600);
+}
+
+/* Custom Styled Map Embed */
+.map-wrap {
+  aspect-ratio: 16/9;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  position: relative;
+  background-color: var(--color-sage-100);
+}
+
+.map-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--color-sage-100), var(--color-sand));
+  color: var(--color-sage-800);
+  text-align: center;
+  padding: 20px;
+}
+
+.map-pin {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--color-sage-800);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow-md);
+}
+
+/* FAQ Accordion Section */
+.faq-section {
+  padding: var(--space-5xl) 0;
+  background-color: var(--color-cream);
+  border-top: 1px solid var(--color-border-light);
+}
+
+.faq-header-wrap {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto var(--space-3xl);
+}
+
+.faq-accordion-wrap {
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (CONTACT)
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+}

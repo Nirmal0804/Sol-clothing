@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SÖL · Modern Sage Women's Apparel & Atelier</title>
+  <meta name="description" content="Editorial fashion boutique offering consciously crafted women's clothing, architectural tailoring, and sustainable natural fibers in tonal sage.">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Pinterest">PIN</a>
+        <a href="#" aria-label="Editorial Journal">JOURNAL</a>
+      </div>
+      <div class="top-bar-msg">
+        COMPLIMENTARY WORLDWIDE DELIVERY ON ORDERS OVER <span>$150</span>
+      </div>
+      <div class="top-bar-links">
+        <a href="contact.html">Concierge</a>
+        <a href="#">Join Atelier / Sign In</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Site Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <!-- Mobile Menu Hamburger -->
+      <button class="menu-toggle" id="menu-toggle-btn" onclick="openMobileNav()" aria-label="Open Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Brand Logo -->
+      <a href="index.html" class="site-logo">
+        SÖL<span>.</span>
+        <span class="logo-sub">ATELIER</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Utility Actions -->
+      <div class="header-actions">
+        <!-- Search Trigger -->
+        <button class="action-btn" onclick="openSearchModal()" aria-label="Search Collection">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <!-- Wishlist -->
+        <a href="shop.html" class="action-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="action-badge" id="wishlist-count-badge" style="display:none;">0</span>
+        </a>
+
+        <!-- Cart Trigger -->
+        <button class="action-btn" onclick="openCartDrawer()" aria-label="Shopping Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="action-badge cart-count-badge">1</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-tag">Autumn / Winter Edition</span>
+          <h1 class="display-hero hero-title">
+            CONSCIOUS SILHOUETTES
+            <span>in harmonic tones of sage</span>
+          </h1>
+          <p class="hero-description">
+            Architectural tailoring meets effortless ease. Designed in Paris, crafted with 100% regenerative botanic fibers and zero compromises.
+          </p>
+          <div class="hero-cta-group">
+            <a href="shop.html" class="btn btn-primary">Shop New Arrivals</a>
+            <a href="about.html" class="btn btn-outline">Our Philosophy</a>
+          </div>
+        </div>
+
+        <div class="hero-visual-wrap">
+          <div class="hero-img-box tall">
+            <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=1000&q=85" alt="Model wearing structured sage oversized trench coat">
+          </div>
+          <div class="hero-img-box short">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=85" alt="Editorial model in tonal sage knitwear">
+          </div>
+          <div class="hero-floating-badge">
+            <span class="badge-stat">100%</span>
+            <span class="badge-label">Certified Organic Fibers</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee Ticker Divider -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-item">NEW ARRIVALS · EDITION 04 <span class="marquee-dot"></span></div>
+        <div class="marquee-item">COMPLIMENTARY SHIPPING OVER $150 <span class="marquee-dot"></span></div>
+        <div class="marquee-item">ORGANIC MULBERRY SILK & FLUID WOOLS <span class="marquee-dot"></span></div>
+        <div class="marquee-item">LIMITED RUN ATELIER PRODUCTION <span class="marquee-dot"></span></div>
+        <div class="marquee-item">NEW ARRIVALS · EDITION 04 <span class="marquee-dot"></span></div>
+        <div class="marquee-item">COMPLIMENTARY SHIPPING OVER $150 <span class="marquee-dot"></span></div>
+        <div class="marquee-item">ORGANIC MULBERRY SILK & FLUID WOOLS <span class="marquee-dot"></span></div>
+        <div class="marquee-item">LIMITED RUN ATELIER PRODUCTION <span class="marquee-dot"></span></div>
+      </div>
+    </div>
+
+    <!-- Shop by Category -->
+    <section class="categories-section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-subtitle">Curated Wardrobe</span>
+            <h2 class="section-title">Shop by Category</h2>
+          </div>
+          <a href="shop.html" class="btn-link">View Full Archive →</a>
+        </div>
+
+        <div class="category-grid">
+          <!-- Category 1: Dresses -->
+          <a href="shop.html?category=Dresses" class="category-card">
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=700&q=80" alt="Silk slip and tailored dresses in muted tones">
+            <div class="category-content">
+              <h3 class="category-name">Dresses</h3>
+              <span class="category-count">14 Silhouettes</span>
+            </div>
+          </a>
+
+          <!-- Category 2: Tops & Knitwear -->
+          <a href="shop.html?category=Tops" class="category-card">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="Refined shirts, wrap tops, and cashmere knitwear">
+            <div class="category-content">
+              <h3 class="category-name">Tops & Knits</h3>
+              <span class="category-count">19 Styles</span>
+            </div>
+          </a>
+
+          <!-- Category 3: Outerwear -->
+          <a href="shop.html?category=Outerwear" class="category-card">
+            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=700&q=80" alt="Wool trenches and structured sculpted blazers">
+            <div class="category-content">
+              <h3 class="category-name">Outerwear</h3>
+              <span class="category-count">11 Tailored Coats</span>
+            </div>
+          </a>
+
+          <!-- Category 4: Accessories & Leather -->
+          <a href="shop.html?category=Accessories" class="category-card">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=80" alt="Vegetable-tanned leather bags and cashmere scarves">
+            <div class="category-content">
+              <h3 class="category-name">Accessories</h3>
+              <span class="category-count">8 Essentials</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- New Arrivals Product Grid -->
+    <section class="featured-section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-subtitle">Fresh from the Atelier</span>
+            <h2 class="section-title">New Arrivals</h2>
+          </div>
+          <a href="shop.html" class="btn-link">Explore Collection →</a>
+        </div>
+
+        <div class="product-grid-4">
+          <!-- Card 1 -->
+          <div class="product-card">
+            <div class="product-image-wrap">
+              <a href="product.html">
+                <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=800&q=80" alt="The Structured Oversized Trench" class="product-img-primary">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="The Structured Oversized Trench Back" class="product-img-secondary">
+              </a>
+              <div class="product-badges">
+                <span class="badge badge-new">Bestseller</span>
+              </div>
+              <button class="wishlist-btn active" data-wishlist-id="prod-1" onclick="WishlistState.toggle('prod-1', 'The Structured Oversized Trench')" aria-label="Save to Wishlist">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+              <button class="product-quick-add" onclick="CartState.addItem({
+                id: 'prod-1',
+                name: 'The Structured Oversized Trench',
+                price: 285,
+                color: 'Sage Olive',
+                size: 'M',
+                qty: 1,
+                image: 'https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=800&q=80'
+              })">Quick Add to Bag +</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Outerwear</span>
+              <h3 class="product-title"><a href="product.html">The Structured Oversized Trench</a></h3>
+              <div class="product-price-row">
+                <span class="price-current">$285</span>
+              </div>
+              <div class="product-swatches">
+                <span class="swatch-dot active" style="background-color: #5D7A60;"></span>
+                <span class="swatch-dot" style="background-color: #263829;"></span>
+                <span class="swatch-dot" style="background-color: #EAE6DD;"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="product-card">
+            <div class="product-image-wrap">
+              <a href="product.html">
+                <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80" alt="Satin Drape Maxi Slip Dress" class="product-img-primary">
+                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80" alt="Satin Drape Maxi Slip Dress Alternate" class="product-img-secondary">
+              </a>
+              <div class="product-badges">
+                <span class="badge badge-sale">Sale · 20% Off</span>
+              </div>
+              <button class="wishlist-btn" data-wishlist-id="prod-2" onclick="WishlistState.toggle('prod-2', 'Satin Drape Maxi Slip Dress')" aria-label="Save to Wishlist">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+              <button class="product-quick-add" onclick="CartState.addItem({
+                id: 'prod-2',
+                name: 'Satin Drape Maxi Slip Dress',
+                price: 195,
+                color: 'Soft Sage',
+                size: 'S',
+                qty: 1,
+                image: 'https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80'
+              })">Quick Add to Bag +</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Dresses</span>
+              <h3 class="product-title"><a href="product.html">Satin Drape Maxi Slip Dress</a></h3>
+              <div class="product-price-row">
+                <span class="price-current">$195</span>
+                <span class="price-original">$240</span>
+              </div>
+              <div class="product-swatches">
+                <span class="swatch-dot active" style="background-color: #9EBCA0;"></span>
+                <span class="swatch-dot" style="background-color: #FAF8F5;"></span>
+                <span class="swatch-dot" style="background-color: #111411;"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="product-card">
+            <div class="product-image-wrap">
+              <a href="product.html">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80" alt="Relaxed Ribbed Knit Polo" class="product-img-primary">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80" alt="Relaxed Ribbed Knit Polo Alternate" class="product-img-secondary">
+              </a>
+              <div class="product-badges">
+                <span class="badge badge-organic">Organic</span>
+              </div>
+              <button class="wishlist-btn active" data-wishlist-id="prod-3" onclick="WishlistState.toggle('prod-3', 'Relaxed Ribbed Knit Polo')" aria-label="Save to Wishlist">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+              <button class="product-quick-add" onclick="CartState.addItem({
+                id: 'prod-3',
+                name: 'Relaxed Ribbed Knit Polo',
+                price: 135,
+                color: 'Light Sage',
+                size: 'M',
+                qty: 1,
+                image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80'
+              })">Quick Add to Bag +</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Tops</span>
+              <h3 class="product-title"><a href="product.html">Relaxed Ribbed Knit Polo</a></h3>
+              <div class="product-price-row">
+                <span class="price-current">$135</span>
+              </div>
+              <div class="product-swatches">
+                <span class="swatch-dot active" style="background-color: #C5D8C3;"></span>
+                <span class="swatch-dot" style="background-color: #F3F1EB;"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="product-card">
+            <div class="product-image-wrap">
+              <a href="product.html">
+                <img src="https://images.unsplash.com/photo-1508427953056-b00b8d78ebf5?auto=format&fit=crop&w=800&q=80" alt="Tailored Wide-Leg Pleated Trouser" class="product-img-primary">
+                <img src="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?auto=format&fit=crop&w=800&q=80" alt="Tailored Wide-Leg Pleated Trouser Alternate" class="product-img-secondary">
+              </a>
+              <div class="product-badges">
+                <span class="badge badge-new">Editor Pick</span>
+              </div>
+              <button class="wishlist-btn" data-wishlist-id="prod-4" onclick="WishlistState.toggle('prod-4', 'Tailored Wide-Leg Pleated Trouser')" aria-label="Save to Wishlist">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+              <button class="product-quick-add" onclick="CartState.addItem({
+                id: 'prod-4',
+                name: 'Tailored Wide-Leg Pleated Trouser',
+                price: 210,
+                color: 'Olive Drab',
+                size: 'S',
+                qty: 1,
+                image: 'https://images.unsplash.com/photo-1508427953056-b00b8d78ebf5?auto=format&fit=crop&w=800&q=80'
+              })">Quick Add to Bag +</button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Bottoms</span>
+              <h3 class="product-title"><a href="product.html">Tailored Wide-Leg Trouser</a></h3>
+              <div class="product-price-row">
+                <span class="price-current">$210</span>
+              </div>
+              <div class="product-swatches">
+                <span class="swatch-dot active" style="background-color: #446347;"></span>
+                <span class="swatch-dot" style="background-color: #EEF3ED;"></span>
+                <span class="swatch-dot" style="background-color: #2B302B;"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Split Editorial Narrative Section -->
+    <section class="story-banner-section">
+      <div class="container">
+        <div class="story-split-grid">
+          <div class="story-visual">
+            <img src="https://images.unsplash.com/photo-1584273143981-41c073dfe8f8?auto=format&fit=crop&w=1000&q=85" alt="Editorial model in sculptured green blazer tailoring">
+          </div>
+          <div class="story-text-wrap">
+            <span class="section-subtitle">Atelier Manifesto</span>
+            <h2 class="section-title">Form Follows Fluidity</h2>
+            <blockquote class="story-quote">
+              "We craft garments not for seasons, but for lifetimes of quiet confidence and effortless poise."
+            </blockquote>
+            <p class="story-body">
+              Every seam at SÖL is designed to balance relaxed drape with structured precision. We source exclusively from certified European heritage mills, utilizing unbleached linens, pure mulberry silks, and regenerative wools dyed with low-impact botanical pigments.
+            </p>
+            <div class="story-stats-row">
+              <div class="stat-item">
+                <div class="stat-num">0%</div>
+                <div class="stat-label">Virgin Plastics</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">100%</div>
+                <div class="stat-label">Fair Atelier Wages</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">300+</div>
+                <div class="stat-label">Units Per Release</div>
+              </div>
+            </div>
+            <div>
+              <a href="about.html" class="btn btn-sage">Read Our Story</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Style Stories / Editorial Journal -->
+    <section class="journal-section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-subtitle">Editorial Journal</span>
+            <h2 class="section-title">Style Notes & Features</h2>
+          </div>
+          <a href="#" class="btn-link">Read All Stories →</a>
+        </div>
+
+        <div class="journal-grid">
+          <!-- Story 1 -->
+          <article class="journal-card">
+            <div class="journal-img-wrap">
+              <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=80" alt="Subtle layering guide for autumn tones">
+            </div>
+            <div class="journal-meta">
+              <span>Issue 08</span> · <span>Style Guide</span>
+            </div>
+            <h3 class="journal-title"><a href="#">Tonal Layering: Mastering 5 Shades of Sage</a></h3>
+            <p class="journal-excerpt">
+              How to juxtapose deep forest outerwear with airy celadon silks for a nuanced, high-impact monochrome aesthetic.
+            </p>
+            <a href="#" class="btn-link">Read Article →</a>
+          </article>
+
+          <!-- Story 2 -->
+          <article class="journal-card">
+            <div class="journal-img-wrap">
+              <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=700&q=80" alt="Behind the scenes at the Lyon silk weavers">
+            </div>
+            <div class="journal-meta">
+              <span>Issue 07</span> · <span>Atelier Craft</span>
+            </div>
+            <h3 class="journal-title"><a href="#">Inside the Silk Weaving Houses of Lyon</a></h3>
+            <p class="journal-excerpt">
+              A photo essay exploring the master artisans behind our sand-washed heavy crepe and drape slip skirts.
+            </p>
+            <a href="#" class="btn-link">Read Article →</a>
+          </article>
+
+          <!-- Story 3 -->
+          <article class="journal-card">
+            <div class="journal-img-wrap">
+              <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=700&q=80" alt="Minimalist city wardrobe essentials">
+            </div>
+            <div class="journal-meta">
+              <span>Issue 06</span> · <span>Capsule Edit</span>
+            </div>
+            <h3 class="journal-title"><a href="#">The 7-Piece Street-Luxe Capsule Wardrobe</a></h3>
+            <p class="journal-excerpt">
+              Streamline your everyday rotation with oversized blazers, fluid trousers, and structured ribbed polo knits.
+            </p>
+            <a href="#" class="btn-link">Read Article →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram / Community Gallery Strip -->
+    <section class="insta-gallery-section">
+      <div class="container" style="margin-bottom: 20px;">
+        <div class="section-header-row" style="margin-bottom: 0;">
+          <div>
+            <span class="section-subtitle">Community & Streetwear</span>
+            <h2 class="section-title" style="margin-bottom: 0;">As Seen on @SOL.STUDIO</h2>
+          </div>
+          <a href="#" class="btn-link">Follow Instagram →</a>
+        </div>
+      </div>
+
+      <div class="gallery-strip container-fluid">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=500&q=80" alt="Customer look 1">
+          <div class="gallery-overlay">Shop Look</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=500&q=80" alt="Customer look 2">
+          <div class="gallery-overlay">Shop Look</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80" alt="Customer look 3">
+          <div class="gallery-overlay">Shop Look</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1508427953056-b00b8d78ebf5?auto=format&fit=crop&w=500&q=80" alt="Customer look 4">
+          <div class="gallery-overlay">Shop Look</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=500&q=80" alt="Customer look 5">
+          <div class="gallery-overlay">Shop Look</div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=500&q=80" alt="Customer look 6">
+          <div class="gallery-overlay">Shop Look</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter VIP Section -->
+    <section class="newsletter-banner">
+      <div class="container">
+        <div class="newsletter-content-wrap">
+          <span class="section-subtitle">Private Access</span>
+          <h2 class="section-title" style="margin-bottom: 8px;">Join the SÖL Atelier Club</h2>
+          <p class="text-muted text-sm">
+            Receive private preview access to limited capsule releases, invitations to boutique styling sessions, and $25 off your first order.
+          </p>
+          <form class="newsletter-form-wide" action="#">
+            <input type="email" placeholder="Enter your email address..." required aria-label="Email for newsletter">
+            <button type="submit">Join Atelier</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <!-- Col 1: Brand -->
+        <div class="footer-col footer-col-brand">
+          <div class="footer-brand-title">SÖL STUDIO</div>
+          <p>
+            An independent editorial atelier focused on conscious women's tailoring, modern streetwear silhouettes, and sustainable botanical textiles in tonal sage.
+          </p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="TikTok">TT</a>
+            <a href="#" aria-label="Pinterest">PI</a>
+            <a href="#" aria-label="Vimeo">VM</a>
+          </div>
+        </div>
+
+        <!-- Col 2: Shop Links -->
+        <div class="footer-col accordion-col">
+          <h4 class="footer-heading">Collections</h4>
+          <div class="footer-links">
+            <a href="shop.html">All Apparel</a>
+            <a href="shop.html?category=Outerwear">Tailored Outerwear</a>
+            <a href="shop.html?category=Dresses">Silk Slip Dresses</a>
+            <a href="shop.html?category=Tops">Knitwear & Tops</a>
+            <a href="shop.html?category=Bottoms">Pleated Trousers</a>
+            <a href="shop.html?category=Accessories">Leather Goods</a>
+          </div>
+        </div>
+
+        <!-- Col 3: Customer Care -->
+        <div class="footer-col accordion-col">
+          <h4 class="footer-heading">Client Concierge</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Us</a>
+            <a href="contact.html#faq">Shipping & Deliveries</a>
+            <a href="contact.html#faq">Complimentary Returns</a>
+            <a href="javascript:void(0)" onclick="openSizeGuideModal()">Size & Fit Guide</a>
+            <a href="contact.html#faq">Garment Care</a>
+            <a href="about.html">Atelier Sustainability</a>
+          </div>
+        </div>
+
+        <!-- Col 4: Newsletter -->
+        <div class="footer-col">
+          <h4 class="footer-heading">VIP Journal</h4>
+          <p style="font-size: 0.85rem; color: var(--color-sage-200); margin-bottom: 12px;">
+            Subscribe for quiet releases and editorial lookbooks.
+          </p>
+          <form class="footer-newsletter-form" action="#">
+            <input type="email" class="footer-newsletter-input" placeholder="Your email address..." required aria-label="Footer Email">
+            <button type="submit" class="footer-newsletter-btn">→</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>© 2026 SÖL STUDIO INC. ALL RIGHTS RESERVED. ETHICALLY CRAFTED.</div>
+        <div class="footer-payments">
+          <span class="payment-badge">VISA</span>
+          <span class="payment-badge">MASTERCARD</span>
+          <span class="payment-badge">AMEX</span>
+          <span class="payment-badge">APPLE PAY</span>
+          <span class="payment-badge">KLARNA</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       GLOBAL DRAWERS & MODALS
+       ========================================================================== -->
+
+  <!-- Drawer Overlay -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+
+  <!-- Cart Slide-Out Drawer -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Bag">
+    <div class="drawer-header">
+      <h2 class="drawer-title">YOUR BAG (<span class="cart-count-badge">1</span>)</h2>
+      <button class="drawer-close" onclick="closeCartDrawer()" aria-label="Close Shopping Bag">✕</button>
+    </div>
+
+    <!-- Free Shipping Meter -->
+    <div class="shipping-meter">
+      <div class="meter-text" id="shipping-meter-text">
+        Add <strong>$0.00</strong> more for Complimentary Shipping
+      </div>
+      <div class="meter-bar">
+        <div class="meter-fill" id="shipping-meter-fill" style="width: 100%;"></div>
+      </div>
+    </div>
+
+    <!-- Cart Items List -->
+    <div class="cart-items" id="cart-drawer-items">
+      <!-- Items dynamically populated via main.js -->
+    </div>
+
+    <!-- Cart Footer & Checkout -->
+    <div class="cart-footer" id="cart-drawer-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">$285.00</span>
+      </div>
+      <div class="cart-summary-row" style="color: var(--color-sage-600); font-weight: 600;">
+        <span>Shipping</span>
+        <span>FREE</span>
+      </div>
+      <div class="cart-summary-row cart-total-row">
+        <span>Estimated Total</span>
+        <span id="cart-total">$285.00</span>
+      </div>
+      <button class="btn btn-primary btn-full" onclick="showToast('Proceeding to encrypted checkout...')">Proceed to Checkout</button>
+      <button class="btn btn-outline btn-full" onclick="closeCartDrawer()">Continue Browsing</button>
+    </div>
+  </aside>
+
+  <!-- Mobile Nav Slide-Out Drawer -->
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div class="mobile-nav-header">
+      <a href="index.html" class="site-logo">
+        SÖL<span>.</span>
+      </a>
+      <button class="drawer-close" onclick="closeMobileNav()" aria-label="Close Menu">✕</button>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link active" onclick="closeMobileNav()">Home</a>
+      <a href="shop.html" class="mobile-nav-link" onclick="closeMobileNav()">Shop Collection</a>
+      <a href="about.html" class="mobile-nav-link" onclick="closeMobileNav()">About Us</a>
+      <a href="contact.html" class="mobile-nav-link" onclick="closeMobileNav()">Contact & FAQ</a>
+    </nav>
+
+    <div class="mobile-nav-divider"></div>
+
+    <div class="mobile-secondary-links">
+      <a href="javascript:void(0)" onclick="closeMobileNav(); openSearchModal();">🔍 Search Collection</a>
+      <a href="javascript:void(0)" onclick="closeMobileNav(); openSizeGuideModal();">📏 Size & Fit Guide</a>
+      <a href="contact.html">📞 VIP Concierge</a>
+      <a href="#">👤 My Account</a>
+    </div>
+  </aside>
+
+  <!-- Global Search Modal -->
+  <div class="search-modal" id="search-modal" aria-label="Search Catalog">
+    <div class="search-form-wrap">
+      <input type="text" class="search-input" id="site-search-input" placeholder="Search by style, fabric, or color..." aria-label="Search">
+      <button class="search-close" onclick="closeSearchModal()" aria-label="Close Search">✕</button>
+      
+      <div class="search-quick-tags">
+        <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Trending:</span>
+        <span class="search-tag">Trench Coat</span>
+        <span class="search-tag">Silk Slip</span>
+        <span class="search-tag">Cashmere</span>
+        <span class="search-tag">Wide Leg</span>
+        <span class="search-tag">Olive Blazer</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Size Guide Modal -->
+  <div class="modal" id="size-guide-modal" aria-label="Size Guide">
+    <button class="modal-close" onclick="closeSizeGuideModal()" aria-label="Close Modal">✕</button>
+    <div style="margin-bottom: 24px;">
+      <span class="section-subtitle">Precision Fit</span>
+      <h2 style="font-size: 1.75rem;">SÖL Size & Measurement Guide</h2>
+      <p class="text-muted text-sm">All measurements are provided in inches. Our silhouettes are cut with a relaxed, architectural drape.</p>
+    </div>
+
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+        <thead>
+          <tr style="background-color: var(--color-sage-100); border-bottom: 2px solid var(--color-sage-300);">
+            <th style="padding: 12px;">Size</th>
+            <th style="padding: 12px;">US</th>
+            <th style="padding: 12px;">Bust (in)</th>
+            <th style="padding: 12px;">Waist (in)</th>
+            <th style="padding: 12px;">Hips (in)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">XS</td>
+            <td style="padding: 12px;">0 - 2</td>
+            <td style="padding: 12px;">32 - 33"</td>
+            <td style="padding: 12px;">24 - 25"</td>
+            <td style="padding: 12px;">34 - 35"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">S</td>
+            <td style="padding: 12px;">4 - 6</td>
+            <td style="padding: 12px;">34 - 35"</td>
+            <td style="padding: 12px;">26 - 27"</td>
+            <td style="padding: 12px;">36 - 37"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border); background-color: var(--color-sage-50);">
+            <td style="padding: 12px; font-weight: 700;">M</td>
+            <td style="padding: 12px;">8 - 10</td>
+            <td style="padding: 12px;">36 - 37"</td>
+            <td style="padding: 12px;">28 - 29"</td>
+            <td style="padding: 12px;">38 - 39"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">L</td>
+            <td style="padding: 12px;">12 - 14</td>
+            <td style="padding: 12px;">38 - 40"</td>
+            <td style="padding: 12px;">30 - 32"</td>
+            <td style="padding: 12px;">40 - 42"</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px; font-weight: 700;">XL</td>
+            <td style="padding: 12px;">16</td>
+            <td style="padding: 12px;">41 - 43"</td>
+            <td style="padding: 12px;">33 - 35"</td>
+            <td style="padding: 12px;">43 - 45"</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="margin-top: 24px; padding: 16px; background-color: var(--color-sage-50); border: 1px solid var(--color-sage-100);">
+      <p style="font-size: 0.8rem; color: var(--color-sage-800);">
+        <strong>Fit Recommendation:</strong> If you are in between sizes or prefer a tailored closer fit rather than our signature oversized streetwear silhouette, we recommend sizing down one size.
+      </p>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

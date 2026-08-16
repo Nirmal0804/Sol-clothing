@@ -1,0 +1,253 @@
+/* ==========================================================================
+   PAGE 4: ABOUT US PAGE STYLES
+   ========================================================================== */
+
+.about-hero {
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: var(--color-sage-900);
+  color: var(--color-cream);
+  padding: var(--space-4xl) var(--container-pad);
+  overflow: hidden;
+}
+
+.about-hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.38;
+  filter: grayscale(30%);
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.about-hero-title {
+  color: var(--color-white);
+  margin-bottom: var(--space-md);
+}
+
+.about-hero-sub {
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  color: var(--color-sage-100);
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+/* Alternating Brand Narrative Sections */
+.narrative-section {
+  padding: var(--space-5xl) 0;
+}
+
+.narrative-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 6vw, 96px);
+  align-items: center;
+  margin-bottom: var(--space-5xl);
+}
+
+.narrative-row:last-child {
+  margin-bottom: 0;
+}
+
+.narrative-row.reversed {
+  direction: rtl;
+}
+
+.narrative-row.reversed > * {
+  direction: ltr;
+}
+
+.narrative-image {
+  position: relative;
+  aspect-ratio: 4/5;
+  overflow: hidden;
+  background-color: var(--color-sand);
+}
+
+.narrative-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.narrative-image:hover img {
+  transform: scale(1.04);
+}
+
+.narrative-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  max-width: 520px;
+}
+
+.narrative-heading {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  line-height: 1.15;
+}
+
+.narrative-body {
+  font-size: 0.95rem;
+  color: var(--color-muted);
+  line-height: 1.8;
+}
+
+/* Values & Pillars */
+.pillars-section {
+  padding: var(--space-5xl) 0;
+  background-color: var(--color-sage-50);
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(24px, 4vw, 48px);
+  margin-top: var(--space-3xl);
+}
+
+.pillar-card {
+  background-color: var(--color-cream);
+  padding: clamp(24px, 4vw, 40px);
+  border: 1px solid var(--color-sage-100);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.pillar-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+.pillar-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: var(--color-sage-100);
+  color: var(--color-sage-800);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pillar-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.pillar-desc {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  line-height: 1.7;
+}
+
+/* Sustainability Metric Callout */
+.sustainability-banner {
+  background-color: var(--color-sage-800);
+  color: var(--color-cream);
+  padding: var(--space-5xl) 0;
+  text-align: center;
+}
+
+.sustainability-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(24px, 5vw, 64px);
+  margin-top: var(--space-3xl);
+}
+
+.sust-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sust-stat-num {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 800;
+  color: var(--color-sage-200);
+  line-height: 1;
+}
+
+.sust-stat-title {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-white);
+}
+
+.sust-stat-desc {
+  font-size: 0.85rem;
+  color: var(--color-sage-200);
+  line-height: 1.6;
+}
+
+/* Atelier Photo Gallery */
+.atelier-gallery-section {
+  padding: var(--space-5xl) 0;
+}
+
+.atelier-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr 1fr;
+  gap: 20px;
+  margin-top: var(--space-2xl);
+}
+
+.atelier-img-box {
+  aspect-ratio: 4/5;
+  overflow: hidden;
+  background-color: var(--color-sand);
+}
+
+.atelier-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.atelier-img-box:hover img {
+  transform: scale(1.05);
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (ABOUT)
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .narrative-row {
+    grid-template-columns: 1fr;
+    gap: var(--space-2xl);
+  }
+  .narrative-row.reversed {
+    direction: ltr;
+  }
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+  .sustainability-stats-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-2xl);
+  }
+  .atelier-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story & Atelier · SÖL Modern Sage Women's Apparel</title>
+  <meta name="description" content="Discover the origins and slow-fashion ethos of SÖL STUDIO. Designed in Paris, honoring regenerative botanical fibers and conscious tailoring.">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Pinterest">PIN</a>
+        <a href="#" aria-label="Editorial Journal">JOURNAL</a>
+      </div>
+      <div class="top-bar-msg">
+        COMPLIMENTARY WORLDWIDE DELIVERY ON ORDERS OVER <span>$150</span>
+      </div>
+      <div class="top-bar-links">
+        <a href="contact.html">Concierge</a>
+        <a href="#">Join Atelier / Sign In</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Site Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <button class="menu-toggle" id="menu-toggle-btn" onclick="openMobileNav()" aria-label="Open Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a href="index.html" class="site-logo">
+        SÖL<span>.</span>
+        <span class="logo-sub">ATELIER</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="action-btn" onclick="openSearchModal()" aria-label="Search Collection">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <a href="shop.html" class="action-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="action-badge" id="wishlist-count-badge" style="display:none;">0</span>
+        </a>
+
+        <button class="action-btn" onclick="openCartDrawer()" aria-label="Shopping Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="action-badge cart-count-badge">1</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    
+    <!-- Hero Banner with Editorial Video/Image Feel -->
+    <section class="about-hero">
+      <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1600&q=80" alt="Atelier textile craftsmanship atmosphere" class="about-hero-bg">
+      <div class="about-hero-content">
+        <span class="section-subtitle" style="color: var(--color-sage-300);">Founded in 2021</span>
+        <h1 class="display-hero about-hero-title">CONSCIOUS ELEGANCE</h1>
+        <p class="about-hero-sub">
+          Where architectural Parisian structure merges with effortless street-luxe drape, anchored by a tonal green philosophy.
+        </p>
+      </div>
+    </section>
+
+    <!-- Marquee Ticker -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-item">CIRCULARITY · NATURAL DYES <span class="marquee-dot"></span></div>
+        <div class="marquee-item">LIMITED SMALL-BATCH CAPSULES <span class="marquee-dot"></span></div>
+        <div class="marquee-item">TRACEABLE EUROPEAN MILLS <span class="marquee-dot"></span></div>
+        <div class="marquee-item">CIRCULARITY · NATURAL DYES <span class="marquee-dot"></span></div>
+        <div class="marquee-item">LIMITED SMALL-BATCH CAPSULES <span class="marquee-dot"></span></div>
+      </div>
+    </div>
+
+    <!-- Alternating Brand Narrative Sections -->
+    <section class="narrative-section">
+      <div class="container">
+        
+        <!-- Story Block 1: The Genesis (Image Left / Text Right) -->
+        <div class="narrative-row">
+          <div class="narrative-image">
+            <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=1000&q=85" alt="Founding design studio sketches and draping">
+          </div>
+          <div class="narrative-content">
+            <span class="section-subtitle">Chapter I — Genesis</span>
+            <h2 class="narrative-heading">Rejecting the Fast-Fashion Treadmill</h2>
+            <p class="narrative-body">
+              SÖL was established with a singular conviction: women’s fashion should feel simultaneously empowering, tactile, and mindful. Tired of rapid trend cycles and synthetic polyester dominance, we set out to build an intentional wardrobe of enduring staples.
+            </p>
+            <p class="narrative-body">
+              Our color signature — a curated continuum of sage, olive, moss, and celadon — is inspired by natural flora that thrives in stillness. Sage represents renewal, longevity, and a calm, quiet authority.
+            </p>
+          </div>
+        </div>
+
+        <!-- Story Block 2: The Craft (Image Right / Text Left) -->
+        <div class="narrative-row reversed">
+          <div class="narrative-image">
+            <img src="https://images.unsplash.com/photo-1584273143981-41c073dfe8f8?auto=format&fit=crop&w=1000&q=85" alt="Artisan hand-stitching wool lapel">
+          </div>
+          <div class="narrative-content">
+            <span class="section-subtitle">Chapter II — Artisanship</span>
+            <h2 class="narrative-heading">Mastering the Architecture of Drape</h2>
+            <p class="narrative-body">
+              Every garment begins on the wooden dress form in our design atelier. We do not design for the digital screen alone; we drape in physical space, ensuring the shoulder line falls naturally, the sleeve length accommodates movement, and the waist belts fluidly.
+            </p>
+            <p class="narrative-body">
+              From our unlined double-faced wool coats to bias-cut mulberry silk maxi skirts, our pieces transition effortlessly from daytime meetings to late-night gallery openings.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Values & Pillars Section -->
+    <section class="pillars-section">
+      <div class="container">
+        <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+          <span class="section-subtitle">Our Commitments</span>
+          <h2 class="section-title">The Three Pillars of SÖL</h2>
+          <p class="text-muted text-sm">Every garment we release adheres to strict environmental and human welfare benchmarks.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <!-- Pillar 1 -->
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Regenerative Sourcing</h3>
+            <p class="pillar-desc">
+              We exclusively use GOTS-certified organic cotton, French flax linen, grade-A Mongolian cashmere, and botanically dyed silks sourced directly from family-run European farms.
+            </p>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                <line x1="15" y1="9" x2="15.01" y2="9"></line>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Fair Wage Ateliers</h3>
+            <p class="pillar-desc">
+              Our small-batch manufacturing partners in Portugal and Northern Italy pay on average 2.4x the regional living wage, with comprehensive health and pension guarantees for all patternmakers.
+            </p>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="23 4 23 10 17 10"></polyline>
+                <polyline points="1 20 1 14 7 14"></polyline>
+                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+              </svg>
+            </div>
+            <h3 class="pillar-title">Circular Lifecycle</h3>
+            <p class="pillar-desc">
+              We provide lifetime complimentary button and seam repairs on every purchase, and our buy-back archive program gives pre-loved SÖL pieces a second life.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sustainability Metric Callout Banner -->
+    <section class="sustainability-banner">
+      <div class="container">
+        <span class="section-subtitle" style="color: var(--color-sage-300);">Impact Transparency</span>
+        <h2 style="font-size: clamp(2rem, 4vw, 3rem); color: var(--color-white); margin-bottom: 16px;">MEASURED PROGRESS, NO GREENWASHING</h2>
+        <p style="max-width: 600px; margin: 0 auto; color: var(--color-sage-200); font-size: 0.95rem;">
+          We track full carbon emissions per garment SKU and offset 120% through certified reforestation projects in the Amazon basin.
+        </p>
+
+        <div class="sustainability-stats-grid">
+          <div class="sust-stat-card">
+            <div class="sust-stat-num">100%</div>
+            <div class="sust-stat-title">Plastic-Free Packaging</div>
+            <p class="sust-stat-desc">FSC-certified recycled craft boxes and home-compostable cornstarch bags.</p>
+          </div>
+          <div class="sust-stat-card">
+            <div class="sust-stat-num">0%</div>
+            <div class="sust-stat-title">Toxic Heavy Metal Dyes</div>
+            <p class="sust-stat-desc">Colored using plant roots, walnut husks, and low-water botanical extraction.</p>
+          </div>
+          <div class="sust-stat-card">
+            <div class="sust-stat-num">300</div>
+            <div class="sust-stat-title">Units Maximum Per Release</div>
+            <p class="sust-stat-desc">Small batch production guarantees zero unsold landfill inventory.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Atelier Photo Gallery -->
+    <section class="atelier-gallery-section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-subtitle">Behind the Scenes</span>
+            <h2 class="section-title">Inside the Studio</h2>
+          </div>
+          <a href="contact.html" class="btn-link">Book a Fitting →</a>
+        </div>
+
+        <div class="atelier-grid">
+          <div class="atelier-img-box">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Fitting session in studio">
+          </div>
+          <div class="atelier-img-box">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80" alt="Material inspection">
+          </div>
+          <div class="atelier-img-box">
+            <img src="https://images.unsplash.com/photo-1508427953056-b00b8d78ebf5?auto=format&fit=crop&w=800&q=80" alt="Pattern cutting table">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="newsletter-banner" style="background-color: var(--color-sage-800); color: var(--color-cream);">
+      <div class="container">
+        <div class="newsletter-content-wrap">
+          <span class="section-subtitle" style="color: var(--color-sage-300);">Discover the Wardrobe</span>
+          <h2 class="section-title" style="color: var(--color-white); margin-bottom: 12px;">Experience the Autumn / Winter Edit</h2>
+          <p style="color: var(--color-sage-200); max-width: 500px; margin-bottom: 24px; font-size: 0.95rem;">
+            Explore our curated selection of outerwear, silk dresses, and soft cashmere knits.
+          </p>
+          <a href="shop.html" class="btn btn-sage">Explore the Collection</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-col footer-col-brand">
+          <div class="footer-brand-title">SÖL STUDIO</div>
+          <p>
+            An independent editorial atelier focused on conscious women's tailoring, modern streetwear silhouettes, and sustainable botanical textiles in tonal sage.
+          </p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="TikTok">TT</a>
+            <a href="#" aria-label="Pinterest">PI</a>
+            <a href="#" aria-label="Vimeo">VM</a>
+          </div>
+        </div>
+
+        <div class="footer-col accordion-col">
+          <h4 class="footer-heading">Collections</h4>
+          <div class="footer-links">
+            <a href="shop.html">All Apparel</a>
+            <a href="shop.html?category=Outerwear">Tailored Outerwear</a>
+            <a href="shop.html?category=Dresses">Silk Slip Dresses</a>
+            <a href="shop.html?category=Tops">Knitwear & Tops</a>
+            <a href="shop.html?category=Bottoms">Pleated Trousers</a>
+            <a href="shop.html?category=Accessories">Leather Goods</a>
+          </div>
+        </div>
+
+        <div class="footer-col accordion-col">
+          <h4 class="footer-heading">Client Concierge</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Us</a>
+            <a href="contact.html#faq">Shipping & Deliveries</a>
+            <a href="contact.html#faq">Complimentary Returns</a>
+            <a href="javascript:void(0)" onclick="openSizeGuideModal()">Size & Fit Guide</a>
+            <a href="contact.html#faq">Garment Care</a>
+            <a href="about.html">Atelier Sustainability</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">VIP Journal</h4>
+          <p style="font-size: 0.85rem; color: var(--color-sage-200); margin-bottom: 12px;">
+            Subscribe for quiet releases and editorial lookbooks.
+          </p>
+          <form class="footer-newsletter-form" action="#">
+            <input type="email" class="footer-newsletter-input" placeholder="Your email address..." required aria-label="Footer Email">
+            <button type="submit" class="footer-newsletter-btn">→</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 SÖL STUDIO INC. ALL RIGHTS RESERVED. ETHICALLY CRAFTED.</div>
+        <div class="footer-payments">
+          <span class="payment-badge">VISA</span>
+          <span class="payment-badge">MASTERCARD</span>
+          <span class="payment-badge">AMEX</span>
+          <span class="payment-badge">APPLE PAY</span>
+          <span class="payment-badge">KLARNA</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Drawers & Modals -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+
+  <!-- Cart Slide-Out Drawer -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Bag">
+    <div class="drawer-header">
+      <h2 class="drawer-title">YOUR BAG (<span class="cart-count-badge">1</span>)</h2>
+      <button class="drawer-close" onclick="closeCartDrawer()" aria-label="Close Shopping Bag">✕</button>
+    </div>
+
+    <div class="shipping-meter">
+      <div class="meter-text" id="shipping-meter-text">
+        Add <strong>$0.00</strong> more for Complimentary Shipping
+      </div>
+      <div class="meter-bar">
+        <div class="meter-fill" id="shipping-meter-fill" style="width: 100%;"></div>
+      </div>
+    </div>
+
+    <div class="cart-items" id="cart-drawer-items"></div>
+
+    <div class="cart-footer" id="cart-drawer-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">$285.00</span>
+      </div>
+      <div class="cart-summary-row" style="color: var(--color-sage-600); font-weight: 600;">
+        <span>Shipping</span>
+        <span>FREE</span>
+      </div>
+      <div class="cart-summary-row cart-total-row">
+        <span>Estimated Total</span>
+        <span id="cart-total">$285.00</span>
+      </div>
+      <button class="btn btn-primary btn-full" onclick="showToast('Proceeding to encrypted checkout...')">Proceed to Checkout</button>
+      <button class="btn btn-outline btn-full" onclick="closeCartDrawer()">Continue Browsing</button>
+    </div>
+  </aside>
+
+  <!-- Mobile Nav Slide-Out Drawer -->
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div class="mobile-nav-header">
+      <a href="index.html" class="site-logo">
+        SÖL<span>.</span>
+      </a>
+      <button class="drawer-close" onclick="closeMobileNav()" aria-label="Close Menu">✕</button>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link" onclick="closeMobileNav()">Home</a>
+      <a href="shop.html" class="mobile-nav-link" onclick="closeMobileNav()">Shop Collection</a>
+      <a href="about.html" class="mobile-nav-link active" onclick="closeMobileNav()">About Us</a>
+      <a href="contact.html" class="mobile-nav-link" onclick="closeMobileNav()">Contact & FAQ</a>
+    </nav>
+
+    <div class="mobile-nav-divider"></div>
+
+    <div class="mobile-secondary-links">
+      <a href="javascript:void(0)" onclick="closeMobileNav(); openSearchModal();">🔍 Search Collection</a>
+      <a href="javascript:void(0)" onclick="closeMobileNav(); openSizeGuideModal();">📏 Size & Fit Guide</a>
+      <a href="contact.html">📞 VIP Concierge</a>
+      <a href="#">👤 My Account</a>
+    </div>
+  </aside>
+
+  <!-- Global Search Modal -->
+  <div class="search-modal" id="search-modal" aria-label="Search Catalog">
+    <div class="search-form-wrap">
+      <input type="text" class="search-input" id="site-search-input" placeholder="Search by style, fabric, or color..." aria-label="Search">
+      <button class="search-close" onclick="closeSearchModal()" aria-label="Close Search">✕</button>
+      
+      <div class="search-quick-tags">
+        <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Trending:</span>
+        <span class="search-tag">Trench Coat</span>
+        <span class="search-tag">Silk Slip</span>
+        <span class="search-tag">Cashmere</span>
+        <span class="search-tag">Wide Leg</span>
+        <span class="search-tag">Olive Blazer</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Size Guide Modal -->
+  <div class="modal" id="size-guide-modal" aria-label="Size Guide">
+    <button class="modal-close" onclick="closeSizeGuideModal()" aria-label="Close Modal">✕</button>
+    <div style="margin-bottom: 24px;">
+      <span class="section-subtitle">Precision Fit</span>
+      <h2 style="font-size: 1.75rem;">SÖL Size & Measurement Guide</h2>
+      <p class="text-muted text-sm">All measurements are provided in inches. Our silhouettes are cut with a relaxed, architectural drape.</p>
+    </div>
+
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+        <thead>
+          <tr style="background-color: var(--color-sage-100); border-bottom: 2px solid var(--color-sage-300);">
+            <th style="padding: 12px;">Size</th>
+            <th style="padding: 12px;">US</th>
+            <th style="padding: 12px;">Bust (in)</th>
+            <th style="padding: 12px;">Waist (in)</th>
+            <th style="padding: 12px;">Hips (in)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">XS</td>
+            <td style="padding: 12px;">0 - 2</td>
+            <td style="padding: 12px;">32 - 33"</td>
+            <td style="padding: 12px;">24 - 25"</td>
+            <td style="padding: 12px;">34 - 35"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">S</td>
+            <td style="padding: 12px;">4 - 6</td>
+            <td style="padding: 12px;">34 - 35"</td>
+            <td style="padding: 12px;">26 - 27"</td>
+            <td style="padding: 12px;">36 - 37"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border); background-color: var(--color-sage-50);">
+            <td style="padding: 12px; font-weight: 700;">M</td>
+            <td style="padding: 12px;">8 - 10</td>
+            <td style="padding: 12px;">36 - 37"</td>
+            <td style="padding: 12px;">28 - 29"</td>
+            <td style="padding: 12px;">38 - 39"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">L</td>
+            <td style="padding: 12px;">12 - 14</td>
+            <td style="padding: 12px;">38 - 40"</td>
+            <td style="padding: 12px;">30 - 32"</td>
+            <td style="padding: 12px;">40 - 42"</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px; font-weight: 700;">XL</td>
+            <td style="padding: 12px;">16</td>
+            <td style="padding: 12px;">41 - 43"</td>
+            <td style="padding: 12px;">33 - 35"</td>
+            <td style="padding: 12px;">43 - 45"</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & VIP Concierge · SÖL Modern Sage Women's Apparel</title>
+  <meta name="description" content="Reach our client concierge team for bespoke sizing assistance, order inquiries, private boutique appointments, and styling consultations.">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Pinterest">PIN</a>
+        <a href="#" aria-label="Editorial Journal">JOURNAL</a>
+      </div>
+      <div class="top-bar-msg">
+        COMPLIMENTARY WORLDWIDE DELIVERY ON ORDERS OVER <span>$150</span>
+      </div>
+      <div class="top-bar-links">
+        <a href="contact.html">Concierge</a>
+        <a href="#">Join Atelier / Sign In</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Site Header -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <button class="menu-toggle" id="menu-toggle-btn" onclick="openMobileNav()" aria-label="Open Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a href="index.html" class="site-logo">
+        SÖL<span>.</span>
+        <span class="logo-sub">ATELIER</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="action-btn" onclick="openSearchModal()" aria-label="Search Collection">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <a href="shop.html" class="action-btn" aria-label="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="action-badge" id="wishlist-count-badge" style="display:none;">0</span>
+        </a>
+
+        <button class="action-btn" onclick="openCartDrawer()" aria-label="Shopping Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="action-badge cart-count-badge">1</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <div class="container">
+        
+        <div class="contact-hero-wrap">
+          <span class="section-subtitle">Client Concierge</span>
+          <h1 class="display-title" style="margin-bottom: 8px;">GET IN TOUCH</h1>
+          <p class="text-muted">
+            Whether you require tailored sizing guidance, private atelier styling appointments, or order assistance, our dedicated team is at your service.
+          </p>
+        </div>
+
+        <!-- 2-Column Grid -->
+        <div class="contact-grid">
+          
+          <!-- Left: Contact Form -->
+          <div class="contact-form-card">
+            <h2 class="contact-form-title">Send a Message</h2>
+            <p class="contact-form-subtitle">We reply to all inquiries within 24 business hours.</p>
+
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label class="form-label" for="contact-name">Full Name *</label>
+                  <input type="text" id="contact-name" class="form-input" placeholder="e.g. Margot Dubois" required>
+                  <span class="form-error-msg">Please enter your name.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="contact-email">Email Address *</label>
+                  <input type="email" id="contact-email" class="form-input" placeholder="margot@example.com" required>
+                  <span class="form-error-msg">Please enter a valid email address.</span>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label class="form-label" for="contact-subject">Subject *</label>
+                  <select id="contact-subject" class="form-select" required>
+                    <option value="" disabled selected>Select an inquiry type</option>
+                    <option value="order">Order Tracking & Delivery</option>
+                    <option value="fitting">Private Atelier Fitting Appointment</option>
+                    <option value="styling">Styling & Sizing Consultation</option>
+                    <option value="returns">Returns & Exchanges</option>
+                    <option value="press">Press & Editorial Partnerships</option>
+                  </select>
+                  <span class="form-error-msg">Please select a subject.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="contact-order">Order Number (Optional)</label>
+                  <input type="text" id="contact-order" class="form-input" placeholder="e.g. SOL-98214">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-message">Your Message *</label>
+                <textarea id="contact-message" class="form-textarea" placeholder="Provide as much detail as possible..." required></textarea>
+                <span class="form-error-msg">Message must be at least 10 characters long.</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="height: 52px;">
+                Dispatch Message →
+              </button>
+            </form>
+          </div>
+
+          <!-- Right: Concierge Details & Flagship Info -->
+          <div class="concierge-card">
+            
+            <div class="concierge-info-box">
+              
+              <!-- Location -->
+              <div class="info-item">
+                <div class="info-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="info-title">Flagship Atelier & Studio</h3>
+                  <p class="info-detail">
+                    424 Broome Street, SoHo<br>
+                    New York, NY 10013<br>
+                    United States
+                  </p>
+                </div>
+              </div>
+
+              <!-- Hours -->
+              <div class="info-item">
+                <div class="info-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="info-title">Atelier Hours</h3>
+                  <p class="info-detail">
+                    Tuesday – Saturday: 11:00 AM – 7:00 PM<br>
+                    Sunday: 12:00 PM – 6:00 PM<br>
+                    Monday: Private Appointments Only
+                  </p>
+                </div>
+              </div>
+
+              <!-- Direct Contact -->
+              <div class="info-item">
+                <div class="info-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="info-title">Concierge Direct</h3>
+                  <p class="info-detail">
+                    Email: <a href="mailto:concierge@solstudio.com">concierge@solstudio.com</a><br>
+                    Phone: <a href="tel:+12125550198">+1 (212) 555-0198</a><br>
+                    WhatsApp: <a href="#">+1 (917) 555-0245</a>
+                  </p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Styled Map Graphic Embed -->
+            <div class="map-wrap">
+              <div class="map-placeholder">
+                <div class="map-pin">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <strong style="font-size: 0.95rem; text-transform: uppercase;">SÖL SOHO FLAGSHIP</strong>
+                <span style="font-size: 0.8rem; color: var(--color-sage-700); margin-top: 4px;">424 Broome St, New York</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        
+        <div class="faq-header-wrap">
+          <span class="section-subtitle">Common Inquiries</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="text-muted text-sm">Everything you need to know about ordering, international shipments, sizing, and garment care.</p>
+        </div>
+
+        <div class="faq-accordion-wrap accordion-wrapper">
+          
+          <!-- FAQ 1 -->
+          <div class="accordion-item">
+            <button class="accordion-btn">
+              <span>What are your domestic and international shipping times?</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                We offer complimentary standard shipping (2–4 business days) on all domestic orders over $150. Expedited overnight shipping is available at checkout for $25. International orders are handled via DHL Express (3–5 business days) with all customs duties prepaid at checkout so there are no unexpected arrival fees.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="accordion-item">
+            <button class="accordion-btn">
+              <span>What is your return & exchange policy?</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                We accept returns on all unworn, unwashed garments with original tags attached within 30 days of delivery. Domestic returns are 100% complimentary via our pre-paid return shipping portal. Refunds are credited to the original payment method within 3 business days of receipt at our atelier.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="accordion-item">
+            <button class="accordion-btn">
+              <span>How do I determine my size across different silhouettes?</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                Our pieces are tailored with an editorial, relaxed streetwear drape. If you prefer a tailored, closer silhouette, we advise choosing one size down. You can refer to our detailed interactive <a href="javascript:void(0)" onclick="openSizeGuideModal()" style="text-decoration: underline; font-weight: 600;">Size Guide</a> with exact measurements for bust, waist, and hips.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="accordion-item">
+            <button class="accordion-btn">
+              <span>How should I care for natural botanical dyed silks and wools?</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                Because our fabrics are colored with organic plant and vegetable pigments, we recommend gentle eco-friendly dry cleaning for outerwear and structured blazers. For silk slip dresses and knitwear, hand-wash in cold water with mild silk detergent, press dry with a clean towel, and dry flat away from direct sunlight.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="accordion-item">
+            <button class="accordion-btn">
+              <span>Can I book a private styling session at the SoHo atelier?</span>
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-content-inner">
+                Yes. We offer complimentary 45-minute private styling consultations with our resident stylist at our Broome Street atelier. Simply submit the contact form above selecting "Private Atelier Fitting" or email concierge@solstudio.com with your preferred date and time.
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Marquee Divider -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-item">CLIENT CONCIERGE · BESPOKE STYLING <span class="marquee-dot"></span></div>
+        <div class="marquee-item">SOHO ATELIER OPEN TUESDAY–SUNDAY <span class="marquee-dot"></span></div>
+        <div class="marquee-item">COMPLIMENTARY WORLDWIDE DELIVERY OVER $150 <span class="marquee-dot"></span></div>
+        <div class="marquee-item">CLIENT CONCIERGE · BESPOKE STYLING <span class="marquee-dot"></span></div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-col footer-col-brand">
+          <div class="footer-brand-title">SÖL STUDIO</div>
+          <p>
+            An independent editorial atelier focused on conscious women's tailoring, modern streetwear silhouettes, and sustainable botanical textiles in tonal sage.
+          </p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="TikTok">TT</a>
+            <a href="#" aria-label="Pinterest">PI</a>
+            <a href="#" aria-label="Vimeo">VM</a>
+          </div>
+        </div>
+
+        <div class="footer-col accordion-col">
+          <h4 class="footer-heading">Collections</h4>
+          <div class="footer-links">
+            <a href="shop.html">All Apparel</a>
+            <a href="shop.html?category=Outerwear">Tailored Outerwear</a>
+            <a href="shop.html?category=Dresses">Silk Slip Dresses</a>
+            <a href="shop.html?category=Tops">Knitwear & Tops</a>
+            <a href="shop.html?category=Bottoms">Pleated Trousers</a>
+            <a href="shop.html?category=Accessories">Leather Goods</a>
+          </div>
+        </div>
+
+        <div class="footer-col accordion-col">
+          <h4 class="footer-heading">Client Concierge</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Us</a>
+            <a href="contact.html#faq">Shipping & Deliveries</a>
+            <a href="contact.html#faq">Complimentary Returns</a>
+            <a href="javascript:void(0)" onclick="openSizeGuideModal()">Size & Fit Guide</a>
+            <a href="contact.html#faq">Garment Care</a>
+            <a href="about.html">Atelier Sustainability</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">VIP Journal</h4>
+          <p style="font-size: 0.85rem; color: var(--color-sage-200); margin-bottom: 12px;">
+            Subscribe for quiet releases and editorial lookbooks.
+          </p>
+          <form class="footer-newsletter-form" action="#">
+            <input type="email" class="footer-newsletter-input" placeholder="Your email address..." required aria-label="Footer Email">
+            <button type="submit" class="footer-newsletter-btn">→</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 SÖL STUDIO INC. ALL RIGHTS RESERVED. ETHICALLY CRAFTED.</div>
+        <div class="footer-payments">
+          <span class="payment-badge">VISA</span>
+          <span class="payment-badge">MASTERCARD</span>
+          <span class="payment-badge">AMEX</span>
+          <span class="payment-badge">APPLE PAY</span>
+          <span class="payment-badge">KLARNA</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Drawers & Modals -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+
+  <!-- Cart Slide-Out Drawer -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Bag">
+    <div class="drawer-header">
+      <h2 class="drawer-title">YOUR BAG (<span class="cart-count-badge">1</span>)</h2>
+      <button class="drawer-close" onclick="closeCartDrawer()" aria-label="Close Shopping Bag">✕</button>
+    </div>
+
+    <div class="shipping-meter">
+      <div class="meter-text" id="shipping-meter-text">
+        Add <strong>$0.00</strong> more for Complimentary Shipping
+      </div>
+      <div class="meter-bar">
+        <div class="meter-fill" id="shipping-meter-fill" style="width: 100%;"></div>
+      </div>
+    </div>
+
+    <div class="cart-items" id="cart-drawer-items"></div>
+
+    <div class="cart-footer" id="cart-drawer-footer">
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">$285.00</span>
+      </div>
+      <div class="cart-summary-row" style="color: var(--color-sage-600); font-weight: 600;">
+        <span>Shipping</span>
+        <span>FREE</span>
+      </div>
+      <div class="cart-summary-row cart-total-row">
+        <span>Estimated Total</span>
+        <span id="cart-total">$285.00</span>
+      </div>
+      <button class="btn btn-primary btn-full" onclick="showToast('Proceeding to encrypted checkout...')">Proceed to Checkout</button>
+      <button class="btn btn-outline btn-full" onclick="closeCartDrawer()">Continue Browsing</button>
+    </div>
+  </aside>
+
+  <!-- Mobile Nav Slide-Out Drawer -->
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile Navigation">
+    <div class="mobile-nav-header">
+      <a href="index.html" class="site-logo">
+        SÖL<span>.</span>
+      </a>
+      <button class="drawer-close" onclick="closeMobileNav()" aria-label="Close Menu">✕</button>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link" onclick="closeMobileNav()">Home</a>
+      <a href="shop.html" class="mobile-nav-link" onclick="closeMobileNav()">Shop Collection</a>
+      <a href="about.html" class="mobile-nav-link" onclick="closeMobileNav()">About Us</a>
+      <a href="contact.html" class="mobile-nav-link active" onclick="closeMobileNav()">Contact & FAQ</a>
+    </nav>
+
+    <div class="mobile-nav-divider"></div>
+
+    <div class="mobile-secondary-links">
+      <a href="javascript:void(0)" onclick="closeMobileNav(); openSearchModal();">🔍 Search Collection</a>
+      <a href="javascript:void(0)" onclick="closeMobileNav(); openSizeGuideModal();">📏 Size & Fit Guide</a>
+      <a href="contact.html">📞 VIP Concierge</a>
+      <a href="#">👤 My Account</a>
+    </div>
+  </aside>
+
+  <!-- Global Search Modal -->
+  <div class="search-modal" id="search-modal" aria-label="Search Catalog">
+    <div class="search-form-wrap">
+      <input type="text" class="search-input" id="site-search-input" placeholder="Search by style, fabric, or color..." aria-label="Search">
+      <button class="search-close" onclick="closeSearchModal()" aria-label="Close Search">✕</button>
+      
+      <div class="search-quick-tags">
+        <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Trending:</span>
+        <span class="search-tag">Trench Coat</span>
+        <span class="search-tag">Silk Slip</span>
+        <span class="search-tag">Cashmere</span>
+        <span class="search-tag">Wide Leg</span>
+        <span class="search-tag">Olive Blazer</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Size Guide Modal -->
+  <div class="modal" id="size-guide-modal" aria-label="Size Guide">
+    <button class="modal-close" onclick="closeSizeGuideModal()" aria-label="Close Modal">✕</button>
+    <div style="margin-bottom: 24px;">
+      <span class="section-subtitle">Precision Fit</span>
+      <h2 style="font-size: 1.75rem;">SÖL Size & Measurement Guide</h2>
+      <p class="text-muted text-sm">All measurements are provided in inches. Our silhouettes are cut with a relaxed, architectural drape.</p>
+    </div>
+
+    <div style="overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left;">
+        <thead>
+          <tr style="background-color: var(--color-sage-100); border-bottom: 2px solid var(--color-sage-300);">
+            <th style="padding: 12px;">Size</th>
+            <th style="padding: 12px;">US</th>
+            <th style="padding: 12px;">Bust (in)</th>
+            <th style="padding: 12px;">Waist (in)</th>
+            <th style="padding: 12px;">Hips (in)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">XS</td>
+            <td style="padding: 12px;">0 - 2</td>
+            <td style="padding: 12px;">32 - 33"</td>
+            <td style="padding: 12px;">24 - 25"</td>
+            <td style="padding: 12px;">34 - 35"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">S</td>
+            <td style="padding: 12px;">4 - 6</td>
+            <td style="padding: 12px;">34 - 35"</td>
+            <td style="padding: 12px;">26 - 27"</td>
+            <td style="padding: 12px;">36 - 37"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border); background-color: var(--color-sage-50);">
+            <td style="padding: 12px; font-weight: 700;">M</td>
+            <td style="padding: 12px;">8 - 10</td>
+            <td style="padding: 12px;">36 - 37"</td>
+            <td style="padding: 12px;">28 - 29"</td>
+            <td style="padding: 12px;">38 - 39"</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--color-border);">
+            <td style="padding: 12px; font-weight: 700;">L</td>
+            <td style="padding: 12px;">12 - 14</td>
+            <td style="padding: 12px;">38 - 40"</td>
+            <td style="padding: 12px;">30 - 32"</td>
+            <td style="padding: 12px;">40 - 42"</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px; font-weight: 700;">XL</td>
+            <td style="padding: 12px;">16</td>
+            <td style="padding: 12px;">41 - 43"</td>
+            <td style="padding: 12px;">33 - 35"</td>
+            <td style="padding: 12px;">43 - 45"</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
