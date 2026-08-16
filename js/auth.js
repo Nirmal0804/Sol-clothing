@@ -146,7 +146,9 @@ document.addEventListener('DOMContentLoaded', () => {
       });
 
       showToast(`Welcome back, ${user.name}!`);
-      renderView();
+      setTimeout(() => {
+        window.location.href = 'index.html';
+      }, 700);
     });
   }
 
@@ -223,8 +225,10 @@ document.addEventListener('DOMContentLoaded', () => {
         loggedInAt: new Date().toISOString()
       });
 
-      showToast(`Atelier account created for ${newUser.name}!`);
-      renderView();
+      showToast(`Welcome, ${newUser.name}! Atelier account created.`);
+      setTimeout(() => {
+        window.location.href = 'index.html';
+      }, 900);
     });
   }
 
