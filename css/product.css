@@ -170,7 +170,7 @@
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  border: 1px solid rgba(0,0,0,0.15);
+  border: 1px solid rgba(0, 0, 0, 0.15);
   cursor: pointer;
   transition: all var(--transition-fast);
 }
@@ -465,12 +465,15 @@
   .pdp-layout {
     grid-template-columns: 1fr;
   }
+
   .pdp-gallery-wrap {
     position: static;
   }
+
   .reviews-header-grid {
     grid-template-columns: 1fr;
   }
+
   .reviews-grid {
     grid-template-columns: 1fr 1fr;
   }
@@ -480,17 +483,21 @@
   .pdp-gallery-wrap {
     grid-template-columns: 1fr;
   }
+
   .pdp-thumbs-list {
     flex-direction: row;
     overflow-x: auto;
   }
+
   .pdp-thumb {
     width: 60px;
     flex-shrink: 0;
   }
+
   .pdp-actions-row {
     grid-template-columns: 100px 1fr auto;
   }
+
   .reviews-grid {
     grid-template-columns: 1fr;
   }

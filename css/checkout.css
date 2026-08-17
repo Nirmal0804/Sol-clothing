@@ -105,8 +105,15 @@
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .panel-heading {
@@ -318,6 +325,7 @@
   .checkout-grid {
     grid-template-columns: 1fr;
   }
+
   .order-summary-card {
     position: static;
   }
@@ -327,13 +335,16 @@
   .checkout-steps-tracker {
     gap: 8px;
   }
+
   .step-indicator span:not(.step-num) {
     display: none;
   }
+
   .form-grid-2,
   .form-grid-3 {
     grid-template-columns: 1fr;
   }
+
   .payment-tabs {
     grid-template-columns: 1fr;
   }

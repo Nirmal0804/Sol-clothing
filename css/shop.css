@@ -242,7 +242,7 @@
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  border: 1px solid rgba(0,0,0,0.15);
+  border: 1px solid rgba(0, 0, 0, 0.15);
   cursor: pointer;
   position: relative;
   transition: transform var(--transition-fast);
@@ -341,12 +341,15 @@
   .shop-layout {
     grid-template-columns: 1fr;
   }
+
   .filter-sidebar {
     display: none;
   }
+
   .mobile-filter-btn {
     display: inline-flex;
   }
+
   .shop-product-grid {
     grid-template-columns: repeat(2, 1fr);
   }
